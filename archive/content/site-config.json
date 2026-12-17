@@ -1,0 +1,114 @@
+{
+  "domain": "skatestopper.ca",
+  "brandName": "Skatestopper.ca",
+  "nicheEn": "skate stoppers and anti-skateboarding deterrents",
+  "nicheFr": "bloque-skate et dissuasifs anti-planche à roulettes",
+  "nicheShortEn": "Skate Stoppers",
+  "nicheShortFr": "Bloque-skate",
+  "taglineEn": "Skate Stoppers Engineered for Canada",
+  "taglineFr": "Bloque-skate conçus pour le Canada",
+  "descriptionEn": "Canadian-built skate stoppers and anti skateboard guards — ledge deterrents and handrail stops engineered for our climate, shipped and installed coast to coast.",
+  "descriptionFr": "Bloque-skate, dissuasifs de rebords et arrêts de mains courantes fabriqués au Canada. Conçus pour notre climat, livrés et installés d'un océan à l'autre.",
+  "phone": "(855) 70 - SKATE (75283)",
+  "phoneRaw": "18557075283",
+  "email": "info@skatestopper.ca",
+  "city": "Toronto",
+  "province": "Ontario",
+  "locale": "en-CA",
+  "defaultCity": "toronto",
+  "marketScope": "country",
+  "locales": [
+    "en-CA",
+    "fr-CA"
+  ],
+  "address": {
+    "street": "100 King Street West",
+    "city": "Toronto",
+    "province": "Ontario",
+    "provinceCode": "ON",
+    "country": "Canada",
+    "countryCode": "CA",
+    "postalCode": "M5V 2H1",
+    "serviceArea": "Canada-wide"
+  },
+  "brand": {
+    "primary": "#1a1a1a",
+    "secondary": "#c8102e",
+    "accent": "#7d8085",
+    "bg": "#FAFAFA",
+    "text": "#1e293b",
+    "logoText": "Skatestopper.ca"
+  },
+  "pricing": {
+    "basePrice": "24",
+    "priceRange": "$24-$180 per unit installed",
+    "currency": "CAD"
+  },
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "twitter": ""
+  },
+  "routes": {
+    "products": {
+      "en": "/products",
+      "fr": "/fr/produits"
+    },
+    "industries": {
+      "en": "/industries",
+      "fr": "/fr/secteurs"
+    },
+    "cities": {
+      "en": "/cities",
+      "fr": "/fr/villes"
+    },
+    "blog": {
+      "en": "/blog",
+      "fr": "/fr/blogue"
+    },
+    "about": {
+      "en": "/about",
+      "fr": "/fr/a-propos"
+    },
+    "contact": {
+      "en": "/contact",
+      "fr": "/fr/nous-joindre"
+    },
+    "faq": {
+      "en": "/faq",
+      "fr": "/fr/faq"
+    },
+    "privacy": {
+      "en": "/privacy",
+      "fr": "/fr/confidentialite"
+    },
+    "terms": {
+      "en": "/terms",
+      "fr": "/fr/conditions"
+    }
+  },
+  "keywords": [
+    "skate stoppers",
+    "anti-skateboard devices",
+    "skate deterrents",
+    "ledge stoppers",
+    "handrail skate stoppers"
+  ],
+  "openingHours": [
+    {
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "googleVerification": "DvE73FGekoJ8FnmbZNst3MfSm-ZopRURtnLJ1bqgrlY",
+  "googleMapsApiKey": "",
+  "googlePlaceId": ""
+}

@@ -1,0 +1,862 @@
+{
+  "http://skatestopper.ca/": {
+    "status": 301,
+    "location": "https://skatestopper.ca/"
+  },
+  "http://skatestopper.ca/about": {
+    "status": 301,
+    "location": "https://skatestopper.ca/about"
+  },
+  "http://skatestopper.ca/contact?service=skate-stoppers": {
+    "status": 301,
+    "location": "https://skatestopper.ca/contact?service=skate-stoppers"
+  },
+  "http://skatestopper.ca/fr": {
+    "status": 301,
+    "location": "https://skatestopper.ca/fr"
+  },
+  "http://skatestopper.ca/fr/a-propos": {
+    "status": 301,
+    "location": "https://skatestopper.ca/fr/a-propos"
+  },
+  "http://skatestopper.ca/fr/montreal/bloque-skate": {
+    "status": 301,
+    "location": "https://skatestopper.ca/fr/montreal/bloque-skate"
+  },
+  "http://skatestopper.ca/toronto/skate-stoppers": {
+    "status": 301,
+    "location": "https://skatestopper.ca/toronto/skate-stoppers"
+  },
+  "http://www.skatestopper.ca/": {
+    "status": 301,
+    "location": "https://www.skatestopper.ca/"
+  },
+  "http://www.skatestopper.ca/about": {
+    "status": 301,
+    "location": "https://www.skatestopper.ca/about"
+  },
+  "http://www.skatestopper.ca/contact?service=skate-stoppers": {
+    "status": 301,
+    "location": "https://www.skatestopper.ca/contact?service=skate-stoppers"
+  },
+  "http://www.skatestopper.ca/fr": {
+    "status": 301,
+    "location": "https://www.skatestopper.ca/fr"
+  },
+  "http://www.skatestopper.ca/fr/a-propos": {
+    "status": 301,
+    "location": "https://www.skatestopper.ca/fr/a-propos"
+  },
+  "http://www.skatestopper.ca/fr/montreal/bloque-skate": {
+    "status": 301,
+    "location": "https://www.skatestopper.ca/fr/montreal/bloque-skate"
+  },
+  "http://www.skatestopper.ca/toronto/skate-stoppers": {
+    "status": 301,
+    "location": "https://www.skatestopper.ca/toronto/skate-stoppers"
+  },
+  "https://skatestopper.ca/a-propos": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/about/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/about"
+  },
+  "https://skatestopper.ca/ai.txt": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/apple-icon.png": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/apple-touch-icon.png": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/arrets-skate": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/bandes-dissuasives-lineaires": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/bench-skate-stoppers": {
+    "status": 308,
+    "location": "https://skatestopper.ca/skateboard-deterrents-for-benches"
+  },
+  "https://skatestopper.ca/blog/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/blog"
+  },
+  "https://skatestopper.ca/blog/approbation-bloque-skate-patrimoniaux-bronze": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blog/bloque-skate-mains-courantes-cnb-lapho": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blog/feed.xml": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blog/handrail-stoppers-cnb-aoda-compliance/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/blog/handrail-stoppers-cnb-aoda-compliance"
+  },
+  "https://skatestopper.ca/blog/specifications-bloque-skate-bancs-abribus": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blog/specifier-bloque-skate-hiver-canadien": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blog/specifying-skate-stoppers-canadian-winter/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/blog/specifying-skate-stoppers-canadian-winter"
+  },
+  "https://skatestopper.ca/blogue": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blogue/approbation-bloque-skate-patrimoniaux-bronze": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blogue/bloque-skate-mains-courantes-cnb-lapho": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blogue/handrail-stoppers-cnb-aoda-compliance": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blogue/heritage-procurement-bronze-patina-approval": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blogue/specifications-bloque-skate-bancs-abribus": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blogue/specifier-bloque-skate-hiver-canadien": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blogue/specifying-skate-stoppers-canadian-winter": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/blogue/transit-shelter-bench-stopper-specifications": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/bloque-rebord-dome": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/bloque-skate-banc": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/bloque-skate-decoratifs": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/bloque-skate-main-courante": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/bloque-skate-pyramide": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/bloque-skateboard": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/cities/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/cities"
+  },
+  "https://skatestopper.ca/cities/toronto": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/concrete-set-skate-deterrents": {
+    "status": 308,
+    "location": "https://skatestopper.ca/skateboard-deterrents-for-concrete"
+  },
+  "https://skatestopper.ca/conditions": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/confidentialite": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/contact/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/contact"
+  },
+  "https://skatestopper.ca/contact/?service=skate-stoppers": {
+    "status": 308,
+    "location": "https://skatestopper.ca/contact?service=skate-stoppers"
+  },
+  "https://skatestopper.ca/dispositifs-anti-planche": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/dissuasifs-ancres-beton": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/dissuasifs-anti-grind-skateboard": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/dissuasifs-anti-planche-en-inox": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/dissuasifs-anti-skate-pour-murs": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/dissuasifs-de-skate": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/en": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/faq/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/faq"
+  },
+  "https://skatestopper.ca/feed.xml": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr-ca": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr"
+  },
+  "https://skatestopper.ca/fr/a-propos/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/a-propos"
+  },
+  "https://skatestopper.ca/fr/about": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/anti-skateboard-devices": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/bandes-dissuasives-lineaires": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/dissuasifs-skateboard-pour-trottoirs"
+  },
+  "https://skatestopper.ca/fr/bench-skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/blog": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/blog/approbation-bloque-skate-patrimoniaux-bronze": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/blog/bloque-skate-mains-courantes-cnb-lapho": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/blog/handrail-stoppers-cnb-aoda-compliance": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/blog/heritage-procurement-bronze-patina-approval": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/blog/specifications-bloque-skate-bancs-abribus": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/blog/specifier-bloque-skate-hiver-canadien": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/blog/specifying-skate-stoppers-canadian-winter": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/blog/transit-shelter-bench-stopper-specifications": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/blogue/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/blogue"
+  },
+  "https://skatestopper.ca/fr/blogue/bloque-skate-mains-courantes-cnb-lapho/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/blogue/bloque-skate-mains-courantes-cnb-lapho"
+  },
+  "https://skatestopper.ca/fr/blogue/feed.xml": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/blogue/specifier-bloque-skate-hiver-canadien/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/blogue/specifier-bloque-skate-hiver-canadien"
+  },
+  "https://skatestopper.ca/fr/bloque-rebord-dome": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/dissuasifs-skateboard-pour-rebords"
+  },
+  "https://skatestopper.ca/fr/bloque-skate-banc": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/dissuasifs-skateboard-pour-bancs"
+  },
+  "https://skatestopper.ca/fr/bloque-skate-main-courante": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/dissuasifs-skateboard-pour-mains-courantes"
+  },
+  "https://skatestopper.ca/fr/bloque-skate-pyramide": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/bloque-skate"
+  },
+  "https://skatestopper.ca/fr/bloque-skate/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/bloque-skate"
+  },
+  "https://skatestopper.ca/fr/cities": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/cities/toronto": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/concrete-set-skate-deterrents": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/contact": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/decorative-skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/dissuasifs-ancres-beton": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/faq/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/faq"
+  },
+  "https://skatestopper.ca/fr/handrail-skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/industries": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/iqaluit": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/linear-edge-deterrent-strips": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/llms-full.txt": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/llms.txt": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/montreal/bloque-skate/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/montreal/bloque-skate"
+  },
+  "https://skatestopper.ca/fr/newfoundland-and-labrador": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/no-skateboarding-signs": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/nous-joindre/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/nous-joindre"
+  },
+  "https://skatestopper.ca/fr/nous-joindre/?service=bloque-skate": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/nous-joindre?service=bloque-skate"
+  },
+  "https://skatestopper.ca/fr/ontario/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/ontario"
+  },
+  "https://skatestopper.ca/fr/privacy": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/products": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/products/skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/produits/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/produits"
+  },
+  "https://skatestopper.ca/fr/produits/bloque-skate": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/pyramid-skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/quote": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/robots.txt": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/round-top-ledge-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/secteurs/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/secteurs"
+  },
+  "https://skatestopper.ca/fr/services": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/sitemap.xml": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/skate-deterrents": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/skate-stops": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/skateboard-deterrents-for-walls": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/skateboard-grind-deterrents": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/skateboard-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/soumission": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/st-johns": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/stainless-steel-skateboard-deterrents": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/terms": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/toronto"
+  },
+  "https://skatestopper.ca/fr/toronto/anti-skateboard-devices": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/bandes-dissuasives-lineaires": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/bench-skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/bloque-rebord-dome": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/bloque-skate-banc": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/bloque-skate-main-courante": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/bloque-skate-pyramide": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/concrete-set-skate-deterrents": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/dispositifs-anti-planche": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/dissuasifs-ancres-beton": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/dissuasifs-de-skate": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/handrail-skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/linear-edge-deterrent-strips": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/pyramid-skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/round-top-ledge-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/skate-deterrents": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/toronto/skate-stops": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/vaughan": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/villes/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/fr/villes"
+  },
+  "https://skatestopper.ca/fr/villes/montreal": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/waterloo": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/fr/yellowknife": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/handrail-skate-stoppers": {
+    "status": 308,
+    "location": "https://skatestopper.ca/skateboard-deterrents-for-handrails"
+  },
+  "https://skatestopper.ca/humans.txt": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/icon.svg": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/image-sitemap.xml": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/index.html": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/industries/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/industries"
+  },
+  "https://skatestopper.ca/iqaluit": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/linear-edge-deterrent-strips": {
+    "status": 308,
+    "location": "https://skatestopper.ca/skateboard-deterrents-for-sidewalks"
+  },
+  "https://skatestopper.ca/llms-fr.txt": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/llms-full.txt": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/llms.md": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/manifest.json": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/newfoundland-and-labrador": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/nous-joindre": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/ontario/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/ontario"
+  },
+  "https://skatestopper.ca/panneaux-interdiction-skateboard": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/products/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/products"
+  },
+  "https://skatestopper.ca/products/skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/produits": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/produits/bloque-skate": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/pyramid-skate-stoppers": {
+    "status": 308,
+    "location": "https://skatestopper.ca/skate-stoppers"
+  },
+  "https://skatestopper.ca/quote": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/round-top-ledge-stoppers": {
+    "status": 308,
+    "location": "https://skatestopper.ca/skateboard-deterrents-for-ledges"
+  },
+  "https://skatestopper.ca/rss.xml": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/secteurs": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/services": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/site.webmanifest": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/sitemap-images.xml": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/sitemap-index.xml": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/sitemap.html": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/sitemap/0.xml": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/sitemap_index.xml": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/skate-stoppers/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/skate-stoppers"
+  },
+  "https://skatestopper.ca/soumission": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/st-johns": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/toronto"
+  },
+  "https://skatestopper.ca/toronto/anti-skateboard-devices": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/bandes-dissuasives-lineaires": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/bench-skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/bloque-rebord-dome": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/bloque-skate-banc": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/bloque-skate-main-courante": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/bloque-skate-pyramide": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/concrete-set-skate-deterrents": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/dispositifs-anti-planche": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/dissuasifs-ancres-beton": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/dissuasifs-de-skate": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/handrail-skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/linear-edge-deterrent-strips": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/pyramid-skate-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/round-top-ledge-stoppers": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/skate-deterrents": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/toronto/skate-stoppers/": {
+    "status": 308,
+    "location": "https://skatestopper.ca/toronto/skate-stoppers"
+  },
+  "https://skatestopper.ca/toronto/skate-stops": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/vaughan": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/villes": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/villes/montreal": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/waterloo": {
+    "status": 404,
+    "location": ""
+  },
+  "https://skatestopper.ca/yellowknife": {
+    "status": 404,
+    "location": ""
+  },
+  "https://www.skatestopper.ca/": {
+    "status": 301,
+    "location": "https://skatestopper.ca/"
+  },
+  "https://www.skatestopper.ca/about": {
+    "status": 301,
+    "location": "https://skatestopper.ca/about"
+  },
+  "https://www.skatestopper.ca/contact?service=skate-stoppers": {
+    "status": 301,
+    "location": "https://skatestopper.ca/contact?service=skate-stoppers"
+  },
+  "https://www.skatestopper.ca/fr": {
+    "status": 301,
+    "location": "https://skatestopper.ca/fr"
+  },
+  "https://www.skatestopper.ca/fr/a-propos": {
+    "status": 301,
+    "location": "https://skatestopper.ca/fr/a-propos"
+  },
+  "https://www.skatestopper.ca/fr/montreal/bloque-skate": {
+    "status": 301,
+    "location": "https://skatestopper.ca/fr/montreal/bloque-skate"
+  },
+  "https://www.skatestopper.ca/toronto/skate-stoppers": {
+    "status": 301,
+    "location": "https://skatestopper.ca/toronto/skate-stoppers"
+  }
+}

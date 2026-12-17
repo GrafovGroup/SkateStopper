@@ -1,0 +1,292 @@
+{
+  "endpoint": "/api/quote",
+  "method": "POST",
+  "encoding": "application/json",
+  "keys": [
+    "attribution",
+    "name",
+    "email",
+    "phone",
+    "city",
+    "service",
+    "message",
+    "locale",
+    "page"
+  ],
+  "queryParameter": "service",
+  "attributionParameters": [
+    "utm_source",
+    "utm_medium",
+    "utm_campaign",
+    "utm_term",
+    "utm_content",
+    "gclid",
+    "msclkid",
+    "fbclid",
+    "ref"
+  ],
+  "en": {
+    "path": "/contact",
+    "home": "/",
+    "hero": {
+      "step": "Step 1 of 2",
+      "legend": "Surface to protect",
+      "cta": "Continue",
+      "note": "No obligation — most quotes return within 24 hours.",
+      "options": [
+        {
+          "slug": "skateboard-deterrents-for-ledges",
+          "label": "Skateboard Deterrents for Ledges",
+          "shortLabel": "Ledges"
+        },
+        {
+          "slug": "skateboard-deterrents-for-handrails",
+          "label": "Skateboard Deterrents for Handrails",
+          "shortLabel": "Handrails"
+        },
+        {
+          "slug": "skateboard-deterrents-for-benches",
+          "label": "Skateboard Deterrents for Benches",
+          "shortLabel": "Benches"
+        }
+      ]
+    },
+    "messages": {
+      "name": "Full Name",
+      "nameHint": "John Smith",
+      "email": "Email",
+      "phone": "Phone",
+      "city": "City",
+      "sending": "Sending...",
+      "thanks": "Thank you!",
+      "error": "Something went wrong. Please try again.",
+      "phoneError": "Please enter a valid phone number.",
+      "fieldRequired": "Please fill in this field.",
+      "emailError": "Please enter a valid email address.",
+      "messageError": "Please write at least 10 characters.",
+      "thanksSub": "We'll respond within 24 hours."
+    },
+    "fields": [
+      {
+        "id": "cf-name",
+        "placeholder": "John Smith",
+        "name": "name",
+        "type": "text",
+        "label": "Full Name",
+        "required": true
+      },
+      {
+        "id": "cf-email",
+        "type": "email",
+        "placeholder": "email@example.com",
+        "name": "email",
+        "label": "Email",
+        "required": true
+      },
+      {
+        "id": "cf-phone",
+        "type": "tel",
+        "inputMode": "tel",
+        "autoComplete": "tel",
+        "placeholder": "(416) 555-0100",
+        "name": "phone",
+        "label": "Phone",
+        "required": false
+      },
+      {
+        "id": "cf-city",
+        "placeholder": "toronto",
+        "name": "city",
+        "type": "text",
+        "label": "City",
+        "required": true
+      },
+      {
+        "id": "cf-service",
+        "name": "service",
+        "type": "select",
+        "label": "Product of Interest",
+        "required": false,
+        "options": [
+          {
+            "value": "",
+            "label": "Select a product"
+          },
+          {
+            "value": "Skate Stoppers",
+            "label": "Skate Stoppers",
+            "slug": "skate-stoppers"
+          },
+          {
+            "value": "Skateboard Deterrents for Ledges",
+            "label": "Skateboard Deterrents for Ledges",
+            "slug": "skateboard-deterrents-for-ledges"
+          },
+          {
+            "value": "Skateboard Deterrents for Handrails",
+            "label": "Skateboard Deterrents for Handrails",
+            "slug": "skateboard-deterrents-for-handrails"
+          },
+          {
+            "value": "Skateboard Deterrents for Benches",
+            "label": "Skateboard Deterrents for Benches",
+            "slug": "skateboard-deterrents-for-benches"
+          },
+          {
+            "value": "Skateboard Deterrents for Concrete",
+            "label": "Skateboard Deterrents for Concrete",
+            "slug": "skateboard-deterrents-for-concrete"
+          },
+          {
+            "value": "Skateboard Deterrents for Sidewalks",
+            "label": "Skateboard Deterrents for Sidewalks",
+            "slug": "skateboard-deterrents-for-sidewalks"
+          }
+        ]
+      },
+      {
+        "id": "cf-message",
+        "name": "message",
+        "minLength": "10",
+        "rows": "4",
+        "placeholder": "",
+        "type": "textarea",
+        "label": "Tell us about your project",
+        "required": true
+      }
+    ],
+    "submit": "Get a Quote"
+  },
+  "fr": {
+    "path": "/fr/nous-joindre",
+    "home": "/fr",
+    "hero": {
+      "step": "Étape 1 sur 2",
+      "legend": "Surface à protéger",
+      "cta": "Continuer",
+      "note": "Sans engagement — devis en moins de 24 heures.",
+      "options": [
+        {
+          "slug": "dissuasifs-skateboard-pour-rebords",
+          "label": "Dissuasifs skateboard pour rebords",
+          "shortLabel": "Rebords"
+        },
+        {
+          "slug": "dissuasifs-skateboard-pour-mains-courantes",
+          "label": "Dissuasifs skateboard pour mains courantes",
+          "shortLabel": "Mains courantes"
+        },
+        {
+          "slug": "dissuasifs-skateboard-pour-bancs",
+          "label": "Dissuasifs skateboard pour bancs",
+          "shortLabel": "Bancs"
+        }
+      ]
+    },
+    "messages": {
+      "name": "Nom complet",
+      "nameHint": "Jean Tremblay",
+      "email": "Courriel",
+      "phone": "Téléphone",
+      "city": "Ville",
+      "sending": "Envoi...",
+      "thanks": "Merci!",
+      "error": "Une erreur est survenue. Réessayez.",
+      "phoneError": "Veuillez entrer un numéro de téléphone valide.",
+      "fieldRequired": "Veuillez remplir ce champ.",
+      "emailError": "Veuillez entrer une adresse courriel valide.",
+      "messageError": "Veuillez écrire au moins 10 caractères.",
+      "thanksSub": "Nous répondrons dans les 24 heures."
+    },
+    "fields": [
+      {
+        "id": "cf-name",
+        "placeholder": "Jean Tremblay",
+        "name": "name",
+        "type": "text",
+        "label": "Nom complet",
+        "required": true
+      },
+      {
+        "id": "cf-email",
+        "type": "email",
+        "placeholder": "email@example.com",
+        "name": "email",
+        "label": "Courriel",
+        "required": true
+      },
+      {
+        "id": "cf-phone",
+        "type": "tel",
+        "inputMode": "tel",
+        "autoComplete": "tel",
+        "placeholder": "(416) 555-0100",
+        "name": "phone",
+        "label": "Téléphone",
+        "required": false
+      },
+      {
+        "id": "cf-city",
+        "placeholder": "toronto",
+        "name": "city",
+        "type": "text",
+        "label": "Ville",
+        "required": true
+      },
+      {
+        "id": "cf-service",
+        "name": "service",
+        "type": "select",
+        "label": "Produit d’intérêt",
+        "required": false,
+        "options": [
+          {
+            "value": "",
+            "label": "Choisir un produit"
+          },
+          {
+            "value": "Bloque-skate",
+            "label": "Bloque-skate",
+            "slug": "bloque-skate"
+          },
+          {
+            "value": "Dissuasifs skateboard pour rebords",
+            "label": "Dissuasifs skateboard pour rebords",
+            "slug": "dissuasifs-skateboard-pour-rebords"
+          },
+          {
+            "value": "Dissuasifs skateboard pour mains courantes",
+            "label": "Dissuasifs skateboard pour mains courantes",
+            "slug": "dissuasifs-skateboard-pour-mains-courantes"
+          },
+          {
+            "value": "Dissuasifs skateboard pour bancs",
+            "label": "Dissuasifs skateboard pour bancs",
+            "slug": "dissuasifs-skateboard-pour-bancs"
+          },
+          {
+            "value": "Dissuasifs skateboard pour béton",
+            "label": "Dissuasifs skateboard pour béton",
+            "slug": "dissuasifs-skateboard-pour-beton"
+          },
+          {
+            "value": "Dissuasifs skateboard pour trottoirs",
+            "label": "Dissuasifs skateboard pour trottoirs",
+            "slug": "dissuasifs-skateboard-pour-trottoirs"
+          }
+        ]
+      },
+      {
+        "id": "cf-message",
+        "name": "message",
+        "minLength": "10",
+        "rows": "4",
+        "placeholder": "",
+        "type": "textarea",
+        "label": "Parlez-nous de votre projet",
+        "required": true
+      }
+    ],
+    "submit": "Obtenir un devis"
+  }
+}

@@ -1,0 +1,2046 @@
+{
+  "calgary": {
+    "name": "Calgary",
+    "province": "alberta",
+    "code": "AB",
+    "paths": {
+      "en": "/calgary",
+      "fr": "/fr/calgary"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7",
+        "Average winter": "-7.1°C",
+        "Annual snowfall": "128 cm",
+        "Frost depth": "1.8 m",
+        "Corrosion risk": "low",
+        "Transit authority": "Calgary Transit",
+        "Transit shelters": "1,800"
+      },
+      "locations": [
+        "Stephen Avenue",
+        "Plus-15 entry plazas",
+        "East Village",
+        "Eau Claire"
+      ],
+      "note": "Plus-15 elevated walkway system creates indoor-outdoor transition zones requiring tailored deterrents; CTrain station benches"
+    },
+    "populationLabel": "1.3M",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7",
+        "Hiver moyen": "-7.1°C",
+        "Neige annuelle": "128 cm",
+        "Profondeur de gel": "1.8 m",
+        "Risque de corrosion": "low",
+        "Société de transport": "Calgary Transit",
+        "Abribus": "1,800"
+      },
+      "locations": [
+        "Stephen Avenue",
+        "Plus-15 entry plazas",
+        "East Village",
+        "Eau Claire"
+      ],
+      "note": "Plus-15 elevated walkway system creates indoor-outdoor transition zones requiring tailored deterrents; CTrain station benches"
+    }
+  },
+  "edmonton": {
+    "name": "Edmonton",
+    "province": "alberta",
+    "code": "AB",
+    "paths": {
+      "en": "/edmonton",
+      "fr": "/fr/edmonton"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7B",
+        "Average winter": "-10.4°C",
+        "Annual snowfall": "124 cm",
+        "Frost depth": "2.1 m",
+        "Corrosion risk": "low",
+        "Transit authority": "Edmonton Transit Service (ETS)",
+        "Transit shelters": "1,500"
+      },
+      "locations": [
+        "Churchill Square",
+        "Whyte Avenue storefronts",
+        "ICE District plazas",
+        "Legislature grounds"
+      ],
+      "note": "Provincial Legislature grounds require approved heritage deterrents; LRT station seating"
+    },
+    "populationLabel": "1.0M",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7B",
+        "Hiver moyen": "-10.4°C",
+        "Neige annuelle": "124 cm",
+        "Profondeur de gel": "2.1 m",
+        "Risque de corrosion": "low",
+        "Société de transport": "Edmonton Transit Service (ETS)",
+        "Abribus": "1,500"
+      },
+      "locations": [
+        "Churchill Square",
+        "Whyte Avenue storefronts",
+        "ICE District plazas",
+        "Legislature grounds"
+      ],
+      "note": "Provincial Legislature grounds require approved heritage deterrents; LRT station seating"
+    }
+  },
+  "red-deer": {
+    "name": "Red Deer",
+    "province": "alberta",
+    "code": "AB",
+    "paths": {
+      "en": "/red-deer",
+      "fr": "/fr/red-deer"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7A",
+        "Average winter": "-11.2°C",
+        "Annual snowfall": "138 cm",
+        "Frost depth": "1.9 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "Bower Ponds civic plaza",
+        "Downtown Red Deer",
+        "RDC college campus"
+      ],
+      "note": "Central Alberta hub; Bower Ponds civic development; Red Deer College campus; oil services industry"
+    },
+    "populationLabel": "100K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7A",
+        "Hiver moyen": "-11.2°C",
+        "Neige annuelle": "138 cm",
+        "Profondeur de gel": "1.9 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "Bower Ponds civic plaza",
+        "Downtown Red Deer",
+        "RDC college campus"
+      ],
+      "note": "Central Alberta hub; Bower Ponds civic development; Red Deer College campus; oil services industry"
+    }
+  },
+  "lethbridge": {
+    "name": "Lethbridge",
+    "province": "alberta",
+    "code": "AB",
+    "paths": {
+      "en": "/lethbridge",
+      "fr": "/fr/lethbridge"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7A",
+        "Average winter": "-8.2°C",
+        "Annual snowfall": "113 cm",
+        "Frost depth": "1.7 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "Henderson Lake Park",
+        "Downtown core plaza",
+        "University of Lethbridge"
+      ],
+      "note": "Southern Alberta agricultural hub; University of Lethbridge; chinook wind zone; Zone 7A frost depth"
+    },
+    "populationLabel": "98K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7A",
+        "Hiver moyen": "-8.2°C",
+        "Neige annuelle": "113 cm",
+        "Profondeur de gel": "1.7 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "Henderson Lake Park",
+        "Downtown core plaza",
+        "University of Lethbridge"
+      ],
+      "note": "Southern Alberta agricultural hub; University of Lethbridge; chinook wind zone; Zone 7A frost depth"
+    }
+  },
+  "vancouver": {
+    "name": "Vancouver",
+    "province": "british-columbia",
+    "code": "BC",
+    "paths": {
+      "en": "/vancouver",
+      "fr": "/fr/vancouver"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 4",
+        "Average winter": "4.1°C",
+        "Annual snowfall": "38 cm",
+        "Frost depth": "0.6 m",
+        "Corrosion risk": "very high",
+        "Transit authority": "TransLink",
+        "Transit shelters": "2,400"
+      },
+      "locations": [
+        "Granville Strip",
+        "Robson Square",
+        "Gastown heritage",
+        "Yaletown ledges"
+      ],
+      "note": "Coastal salt-air corrosion REQUIRES stainless steel (316 grade); SkyTrain station ledges; high storefront vandalism on Granville"
+    },
+    "populationLabel": "675K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 4",
+        "Hiver moyen": "4.1°C",
+        "Neige annuelle": "38 cm",
+        "Profondeur de gel": "0.6 m",
+        "Risque de corrosion": "very high",
+        "Société de transport": "TransLink",
+        "Abribus": "2,400"
+      },
+      "locations": [
+        "Granville Strip",
+        "Robson Square",
+        "Gastown heritage",
+        "Yaletown ledges"
+      ],
+      "note": "Coastal salt-air corrosion REQUIRES stainless steel (316 grade); SkyTrain station ledges; high storefront vandalism on Granville"
+    }
+  },
+  "surrey": {
+    "name": "Surrey",
+    "province": "british-columbia",
+    "code": "BC",
+    "paths": {
+      "en": "/surrey",
+      "fr": "/fr/surrey"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 4",
+        "Average winter": "3.7°C",
+        "Annual snowfall": "41 cm",
+        "Frost depth": "0.6 m",
+        "Corrosion risk": "very high",
+        "Transit authority": "TransLink (Surrey Central)",
+        "Transit shelters": "720"
+      },
+      "locations": [
+        "Surrey Central plaza",
+        "Newton Town Centre",
+        "Cloverdale heritage",
+        "King George SkyTrain area"
+      ],
+      "note": "Surrey-Langley SkyTrain extension creates major new station-deployment opportunity; coastal stainless requirement"
+    },
+    "populationLabel": "568K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 4",
+        "Hiver moyen": "3.7°C",
+        "Neige annuelle": "41 cm",
+        "Profondeur de gel": "0.6 m",
+        "Risque de corrosion": "very high",
+        "Société de transport": "TransLink (Surrey Central)",
+        "Abribus": "720"
+      },
+      "locations": [
+        "Surrey Central plaza",
+        "Newton Town Centre",
+        "Cloverdale heritage",
+        "King George SkyTrain area"
+      ],
+      "note": "Surrey-Langley SkyTrain extension creates major new station-deployment opportunity; coastal stainless requirement"
+    }
+  },
+  "burnaby": {
+    "name": "Burnaby",
+    "province": "british-columbia",
+    "code": "BC",
+    "paths": {
+      "en": "/burnaby",
+      "fr": "/fr/burnaby"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 5",
+        "Average winter": "3.9°C",
+        "Annual snowfall": "47 cm",
+        "Frost depth": "0.6 m",
+        "Corrosion risk": "high",
+        "Transit authority": "TransLink"
+      },
+      "locations": [
+        "Metrotown plaza",
+        "SFU UniverCity",
+        "Lougheed Town Centre"
+      ],
+      "note": "Metro Vancouver east suburb; TransLink Expo and Millennium Line stations; Metrotown commercial hub; SFU hilltop campus"
+    },
+    "populationLabel": "249K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 5",
+        "Hiver moyen": "3.9°C",
+        "Neige annuelle": "47 cm",
+        "Profondeur de gel": "0.6 m",
+        "Risque de corrosion": "high",
+        "Société de transport": "TransLink"
+      },
+      "locations": [
+        "Metrotown plaza",
+        "SFU UniverCity",
+        "Lougheed Town Centre"
+      ],
+      "note": "Metro Vancouver east suburb; TransLink Expo and Millennium Line stations; Metrotown commercial hub; SFU hilltop campus"
+    }
+  },
+  "richmond-bc": {
+    "name": "Richmond",
+    "province": "british-columbia",
+    "code": "BC",
+    "paths": {
+      "en": "/richmond-bc",
+      "fr": "/fr/richmond-bc"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 5",
+        "Average winter": "4.2°C",
+        "Annual snowfall": "37 cm",
+        "Frost depth": "0.5 m",
+        "Corrosion risk": "very high",
+        "Transit authority": "TransLink"
+      },
+      "locations": [
+        "Richmond Centre mall exterior",
+        "YVR airport grounds",
+        "Steveston Village waterfront"
+      ],
+      "note": "Metro Vancouver island city; YVR International Airport; Steveston heritage waterfront; tidal corrosion from Fraser Delta"
+    },
+    "populationLabel": "210K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 5",
+        "Hiver moyen": "4.2°C",
+        "Neige annuelle": "37 cm",
+        "Profondeur de gel": "0.5 m",
+        "Risque de corrosion": "very high",
+        "Société de transport": "TransLink"
+      },
+      "locations": [
+        "Richmond Centre mall exterior",
+        "YVR airport grounds",
+        "Steveston Village waterfront"
+      ],
+      "note": "Metro Vancouver island city; YVR International Airport; Steveston heritage waterfront; tidal corrosion from Fraser Delta"
+    }
+  },
+  "abbotsford": {
+    "name": "Abbotsford",
+    "province": "british-columbia",
+    "code": "BC",
+    "paths": {
+      "en": "/abbotsford",
+      "fr": "/fr/abbotsford"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 5",
+        "Average winter": "1.8°C",
+        "Annual snowfall": "53 cm",
+        "Frost depth": "0.6 m",
+        "Corrosion risk": "moderate"
+      },
+      "locations": [
+        "Historic Downtown Heritage Square",
+        "Clearbrook area plazas",
+        "UFV campus"
+      ],
+      "note": "Fraser Valley agricultural hub; Highway 1 commercial corridor; UFV campus"
+    },
+    "populationLabel": "154K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 5",
+        "Hiver moyen": "1.8°C",
+        "Neige annuelle": "53 cm",
+        "Profondeur de gel": "0.6 m",
+        "Risque de corrosion": "moderate"
+      },
+      "locations": [
+        "Historic Downtown Heritage Square",
+        "Clearbrook area plazas",
+        "UFV campus"
+      ],
+      "note": "Fraser Valley agricultural hub; Highway 1 commercial corridor; UFV campus"
+    }
+  },
+  "kelowna": {
+    "name": "Kelowna",
+    "province": "british-columbia",
+    "code": "BC",
+    "paths": {
+      "en": "/kelowna",
+      "fr": "/fr/kelowna"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-3°C",
+        "Annual snowfall": "83 cm",
+        "Frost depth": "0.9 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "City Park waterfront",
+        "Bernard Avenue retail strip",
+        "UBCO campus"
+      ],
+      "note": "Okanagan tourism city; City Park waterfront hardscape; UBCO campus; wine country hospitality venues"
+    },
+    "populationLabel": "145K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-3°C",
+        "Neige annuelle": "83 cm",
+        "Profondeur de gel": "0.9 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "City Park waterfront",
+        "Bernard Avenue retail strip",
+        "UBCO campus"
+      ],
+      "note": "Okanagan tourism city; City Park waterfront hardscape; UBCO campus; wine country hospitality venues"
+    }
+  },
+  "nanaimo": {
+    "name": "Nanaimo",
+    "province": "british-columbia",
+    "code": "BC",
+    "paths": {
+      "en": "/nanaimo",
+      "fr": "/fr/nanaimo"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 5",
+        "Average winter": "3.7°C",
+        "Annual snowfall": "44 cm",
+        "Frost depth": "0.5 m",
+        "Corrosion risk": "very high"
+      },
+      "locations": [
+        "Port Place Mall area",
+        "Harbourfront plaza",
+        "VIU campus"
+      ],
+      "note": "Vancouver Island central hub; BC Ferries terminal; VIU campus; direct Georgia Strait salt-air exposure"
+    },
+    "populationLabel": "100K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 5",
+        "Hiver moyen": "3.7°C",
+        "Neige annuelle": "44 cm",
+        "Profondeur de gel": "0.5 m",
+        "Risque de corrosion": "very high"
+      },
+      "locations": [
+        "Port Place Mall area",
+        "Harbourfront plaza",
+        "VIU campus"
+      ],
+      "note": "Vancouver Island central hub; BC Ferries terminal; VIU campus; direct Georgia Strait salt-air exposure"
+    }
+  },
+  "victoria": {
+    "name": "Victoria",
+    "province": "british-columbia",
+    "code": "BC",
+    "paths": {
+      "en": "/victoria",
+      "fr": "/fr/victoria"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 5",
+        "Average winter": "4.6°C",
+        "Annual snowfall": "26 cm",
+        "Frost depth": "0.45 m",
+        "Corrosion risk": "very high",
+        "Transit authority": "BC Transit (Victoria)",
+        "Transit shelters": "410"
+      },
+      "locations": [
+        "Inner Harbour causeway",
+        "Government Street",
+        "Bastion Square heritage",
+        "Legislature grounds"
+      ],
+      "note": "Provincial Legislative Assembly grounds; heritage Inner Harbour designation; mildest winter in build → year-round install season; marine-grade only"
+    },
+    "populationLabel": "92K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 5",
+        "Hiver moyen": "4.6°C",
+        "Neige annuelle": "26 cm",
+        "Profondeur de gel": "0.45 m",
+        "Risque de corrosion": "very high",
+        "Société de transport": "BC Transit (Victoria)",
+        "Abribus": "410"
+      },
+      "locations": [
+        "Inner Harbour causeway",
+        "Government Street",
+        "Bastion Square heritage",
+        "Legislature grounds"
+      ],
+      "note": "Provincial Legislative Assembly grounds; heritage Inner Harbour designation; mildest winter in build → year-round install season; marine-grade only"
+    }
+  },
+  "prince-george": {
+    "name": "Prince George",
+    "province": "british-columbia",
+    "code": "BC",
+    "paths": {
+      "en": "/prince-george",
+      "fr": "/fr/prince-george"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7A",
+        "Average winter": "-9.5°C",
+        "Annual snowfall": "198 cm",
+        "Frost depth": "1.7 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "CN Centre plaza",
+        "Downtown Prince George",
+        "UNBC campus"
+      ],
+      "note": "Northern BC gateway; UNBC campus; forest industry hub; Zone 7A cold without coastal corrosion"
+    },
+    "populationLabel": "74K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7A",
+        "Hiver moyen": "-9.5°C",
+        "Neige annuelle": "198 cm",
+        "Profondeur de gel": "1.7 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "CN Centre plaza",
+        "Downtown Prince George",
+        "UNBC campus"
+      ],
+      "note": "Northern BC gateway; UNBC campus; forest industry hub; Zone 7A cold without coastal corrosion"
+    }
+  },
+  "winnipeg": {
+    "name": "Winnipeg",
+    "province": "manitoba",
+    "code": "MB",
+    "paths": {
+      "en": "/winnipeg",
+      "fr": "/fr/winnipeg"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7B",
+        "Average winter": "-16.4°C",
+        "Annual snowfall": "113 cm",
+        "Frost depth": "2.4 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "Winnipeg Transit",
+        "Transit shelters": "1,200"
+      },
+      "locations": [
+        "The Forks",
+        "Exchange District heritage",
+        "Portage Avenue storefronts",
+        "Osborne Village"
+      ],
+      "note": "Exchange District National Historic Site requires Heritage Winnipeg approval; deepest frost depth in build → premium foundations"
+    },
+    "populationLabel": "750K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7B",
+        "Hiver moyen": "-16.4°C",
+        "Neige annuelle": "113 cm",
+        "Profondeur de gel": "2.4 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "Winnipeg Transit",
+        "Abribus": "1,200"
+      },
+      "locations": [
+        "The Forks",
+        "Exchange District heritage",
+        "Portage Avenue storefronts",
+        "Osborne Village"
+      ],
+      "note": "Exchange District National Historic Site requires Heritage Winnipeg approval; deepest frost depth in build → premium foundations"
+    }
+  },
+  "moncton": {
+    "name": "Moncton",
+    "province": "new-brunswick",
+    "code": "NB",
+    "paths": {
+      "en": "/moncton",
+      "fr": "/fr/moncton"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-8.5°C",
+        "Annual snowfall": "267 cm",
+        "Frost depth": "1.4 m",
+        "Corrosion risk": "moderate"
+      },
+      "locations": [
+        "Moncton Downtown plaza",
+        "Bore Park riverfront",
+        "Université de Moncton campus"
+      ],
+      "note": "Atlantic Canada's commercial hub; bilingual city; Université de Moncton (francophone); Bay of Fundy tidal influence"
+    },
+    "populationLabel": "79K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-8.5°C",
+        "Neige annuelle": "267 cm",
+        "Profondeur de gel": "1.4 m",
+        "Risque de corrosion": "moderate"
+      },
+      "locations": [
+        "Moncton Downtown plaza",
+        "Bore Park riverfront",
+        "Université de Moncton campus"
+      ],
+      "note": "Atlantic Canada's commercial hub; bilingual city; Université de Moncton (francophone); Bay of Fundy tidal influence"
+    }
+  },
+  "saint-john": {
+    "name": "Saint John",
+    "province": "new-brunswick",
+    "code": "NB",
+    "paths": {
+      "en": "/saint-john",
+      "fr": "/fr/saint-john"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-7.4°C",
+        "Annual snowfall": "220 cm",
+        "Frost depth": "1.4 m",
+        "Corrosion risk": "high"
+      },
+      "locations": [
+        "Uptown Saint John",
+        "Market Square waterfront",
+        "Irving Oil headquarters area"
+      ],
+      "note": "Bay of Fundy port city; Irving Oil industrial presence; heritage uptown stone buildings; high salt-air corrosion"
+    },
+    "populationLabel": "70K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-7.4°C",
+        "Neige annuelle": "220 cm",
+        "Profondeur de gel": "1.4 m",
+        "Risque de corrosion": "high"
+      },
+      "locations": [
+        "Uptown Saint John",
+        "Market Square waterfront",
+        "Irving Oil headquarters area"
+      ],
+      "note": "Bay of Fundy port city; Irving Oil industrial presence; heritage uptown stone buildings; high salt-air corrosion"
+    }
+  },
+  "fredericton": {
+    "name": "Fredericton",
+    "province": "new-brunswick",
+    "code": "NB",
+    "paths": {
+      "en": "/fredericton",
+      "fr": "/fr/fredericton"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-9.3°C",
+        "Annual snowfall": "293 cm",
+        "Frost depth": "1.5 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "Fredericton Green civic area",
+        "Queen Street",
+        "UNB campus"
+      ],
+      "note": "New Brunswick capital; UNB campus; provincial government buildings; heavy Maritime snowfall"
+    },
+    "populationLabel": "63K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-9.3°C",
+        "Neige annuelle": "293 cm",
+        "Profondeur de gel": "1.5 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "Fredericton Green civic area",
+        "Queen Street",
+        "UNB campus"
+      ],
+      "note": "New Brunswick capital; UNB campus; provincial government buildings; heavy Maritime snowfall"
+    }
+  },
+  "st-johns-nl": {
+    "name": "St. John's",
+    "province": "newfoundland",
+    "code": "NL",
+    "paths": {
+      "en": "/st-johns-nl",
+      "fr": "/fr/st-johns-nl"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-4°C",
+        "Annual snowfall": "359 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "very high"
+      },
+      "locations": [
+        "Downtown Water Street",
+        "Confederation Building grounds",
+        "Memorial University campus"
+      ],
+      "note": "Atlantic ocean exposure; highest annual snowfall in our build; MUN campus; oil industry headquarters; harbour heritage"
+    },
+    "populationLabel": "111K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-4°C",
+        "Neige annuelle": "359 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "very high"
+      },
+      "locations": [
+        "Downtown Water Street",
+        "Confederation Building grounds",
+        "Memorial University campus"
+      ],
+      "note": "Atlantic ocean exposure; highest annual snowfall in our build; MUN campus; oil industry headquarters; harbour heritage"
+    }
+  },
+  "halifax": {
+    "name": "Halifax",
+    "province": "nova-scotia",
+    "code": "NS",
+    "paths": {
+      "en": "/halifax",
+      "fr": "/fr/halifax"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-3.7°C",
+        "Annual snowfall": "154 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "very high",
+        "Transit authority": "Halifax Transit",
+        "Transit shelters": "580"
+      },
+      "locations": [
+        "Halifax Waterfront boardwalk",
+        "Spring Garden Road",
+        "Citadel Hill perimeter",
+        "Argyle Street"
+      ],
+      "note": "Atlantic salt-spray corrosion requires marine-grade 316 stainless; Citadel National Historic Site heritage approval; Halifax Harbour boardwalk benches"
+    },
+    "populationLabel": "440K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-3.7°C",
+        "Neige annuelle": "154 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "very high",
+        "Société de transport": "Halifax Transit",
+        "Abribus": "580"
+      },
+      "locations": [
+        "Halifax Waterfront boardwalk",
+        "Spring Garden Road",
+        "Citadel Hill perimeter",
+        "Argyle Street"
+      ],
+      "note": "Atlantic salt-spray corrosion requires marine-grade 316 stainless; Citadel National Historic Site heritage approval; Halifax Harbour boardwalk benches"
+    }
+  },
+  "toronto": {
+    "name": "Toronto",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/toronto",
+      "fr": "/fr/toronto"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-3.7°C",
+        "Annual snowfall": "108 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "Toronto Transit Commission (TTC)",
+        "Transit shelters": "5,200"
+      },
+      "locations": [
+        "Yonge-Dundas",
+        "Nathan Phillips Square",
+        "King West storefronts",
+        "Distillery District ledges"
+      ],
+      "note": "Largest commercial real estate market in Canada; high downtown vandalism complaints; TTC and Metrolinx procurement"
+    },
+    "populationLabel": "2.8M",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-3.7°C",
+        "Neige annuelle": "108 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "Toronto Transit Commission (TTC)",
+        "Abribus": "5,200"
+      },
+      "locations": [
+        "Yonge-Dundas",
+        "Nathan Phillips Square",
+        "King West storefronts",
+        "Distillery District ledges"
+      ],
+      "note": "Largest commercial real estate market in Canada; high downtown vandalism complaints; TTC and Metrolinx procurement"
+    }
+  },
+  "ottawa": {
+    "name": "Ottawa",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/ottawa",
+      "fr": "/fr/ottawa"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-9.1°C",
+        "Annual snowfall": "223 cm",
+        "Frost depth": "1.5 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "OC Transpo",
+        "Transit shelters": "2,300"
+      },
+      "locations": [
+        "Parliament Hill perimeter",
+        "ByWard Market",
+        "Sparks Street",
+        "Confederation Park"
+      ],
+      "note": "Federal heritage designation drives discreet bronze-finish requirements; PSPC procurement for federal buildings"
+    },
+    "populationLabel": "1.0M",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-9.1°C",
+        "Neige annuelle": "223 cm",
+        "Profondeur de gel": "1.5 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "OC Transpo",
+        "Abribus": "2,300"
+      },
+      "locations": [
+        "Parliament Hill perimeter",
+        "ByWard Market",
+        "Sparks Street",
+        "Confederation Park"
+      ],
+      "note": "Federal heritage designation drives discreet bronze-finish requirements; PSPC procurement for federal buildings"
+    }
+  },
+  "mississauga": {
+    "name": "Mississauga",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/mississauga",
+      "fr": "/fr/mississauga"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-3.5°C",
+        "Annual snowfall": "102 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "MiWay",
+        "Transit shelters": "1,100"
+      },
+      "locations": [
+        "Square One area",
+        "Port Credit waterfront",
+        "Streetsville heritage",
+        "City Centre transitway"
+      ],
+      "note": "Corporate campus density (Microsoft, Walmart Canada HQ) drives commercial-real-estate procurement"
+    },
+    "populationLabel": "718K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-3.5°C",
+        "Neige annuelle": "102 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "MiWay",
+        "Abribus": "1,100"
+      },
+      "locations": [
+        "Square One area",
+        "Port Credit waterfront",
+        "Streetsville heritage",
+        "City Centre transitway"
+      ],
+      "note": "Corporate campus density (Microsoft, Walmart Canada HQ) drives commercial-real-estate procurement"
+    }
+  },
+  "brampton": {
+    "name": "Brampton",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/brampton",
+      "fr": "/fr/brampton"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-4.5°C",
+        "Annual snowfall": "111 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "Brampton Transit (Züm)",
+        "Transit shelters": "850"
+      },
+      "locations": [
+        "Garden Square",
+        "Downtown civic plaza",
+        "Bramalea City Centre",
+        "Mount Pleasant Village"
+      ],
+      "note": "Rapidly growing transit network; new Hurontario LRT station seating; strong municipal procurement pipeline"
+    },
+    "populationLabel": "656K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-4.5°C",
+        "Neige annuelle": "111 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "Brampton Transit (Züm)",
+        "Abribus": "850"
+      },
+      "locations": [
+        "Garden Square",
+        "Downtown civic plaza",
+        "Bramalea City Centre",
+        "Mount Pleasant Village"
+      ],
+      "note": "Rapidly growing transit network; new Hurontario LRT station seating; strong municipal procurement pipeline"
+    }
+  },
+  "hamilton": {
+    "name": "Hamilton",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/hamilton",
+      "fr": "/fr/hamilton"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-3.9°C",
+        "Annual snowfall": "134 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "Hamilton Street Railway (HSR)",
+        "Transit shelters": "740"
+      },
+      "locations": [
+        "Gore Park",
+        "Locke Street",
+        "James Street North arts district",
+        "King William entertainment"
+      ],
+      "note": "Steel-city heritage industrial sites; Bayfront Park; James Street arts corridor revitalization driving commercial deterrent demand"
+    },
+    "populationLabel": "579K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-3.9°C",
+        "Neige annuelle": "134 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "Hamilton Street Railway (HSR)",
+        "Abribus": "740"
+      },
+      "locations": [
+        "Gore Park",
+        "Locke Street",
+        "James Street North arts district",
+        "King William entertainment"
+      ],
+      "note": "Steel-city heritage industrial sites; Bayfront Park; James Street arts corridor revitalization driving commercial deterrent demand"
+    }
+  },
+  "london": {
+    "name": "London",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/london",
+      "fr": "/fr/london"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-4.7°C",
+        "Annual snowfall": "194 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "London Transit Commission (LTC)",
+        "Transit shelters": "510"
+      },
+      "locations": [
+        "Dundas Place flexible street",
+        "Western University campus",
+        "Covent Garden Market",
+        "Richmond Row"
+      ],
+      "note": "Western University campus deployments; Dundas Place streetscape redesign with built-in deterrent specs"
+    },
+    "populationLabel": "422K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-4.7°C",
+        "Neige annuelle": "194 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "London Transit Commission (LTC)",
+        "Abribus": "510"
+      },
+      "locations": [
+        "Dundas Place flexible street",
+        "Western University campus",
+        "Covent Garden Market",
+        "Richmond Row"
+      ],
+      "note": "Western University campus deployments; Dundas Place streetscape redesign with built-in deterrent specs"
+    }
+  },
+  "markham": {
+    "name": "Markham",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/markham",
+      "fr": "/fr/markham"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-5.5°C",
+        "Annual snowfall": "121 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "York Region Transit (YRT) / Viva",
+        "Transit shelters": "850"
+      },
+      "locations": [
+        "Markville Mall plaza",
+        "Markham Civic Centre",
+        "Main Street Unionville heritage strip",
+        "Cornell Community Centre"
+      ],
+      "note": "Tech-corridor corporate density (IBM Canada HQ, Allstate, AMD); high-end residential mixed-use; heritage Main Street Unionville bylaw zone"
+    },
+    "populationLabel": "339K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-5.5°C",
+        "Neige annuelle": "121 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "York Region Transit (YRT) / Viva",
+        "Abribus": "850"
+      },
+      "locations": [
+        "Markville Mall plaza",
+        "Markham Civic Centre",
+        "Main Street Unionville heritage strip",
+        "Cornell Community Centre"
+      ],
+      "note": "Tech-corridor corporate density (IBM Canada HQ, Allstate, AMD); high-end residential mixed-use; heritage Main Street Unionville bylaw zone"
+    }
+  },
+  "kitchener": {
+    "name": "Kitchener",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/kitchener",
+      "fr": "/fr/kitchener"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-5.1°C",
+        "Annual snowfall": "115 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "low",
+        "Transit authority": "Grand River Transit (GRT)"
+      },
+      "locations": [
+        "Victoria Park ledges",
+        "King Street plaza benches",
+        "Kitchener Market area"
+      ],
+      "note": "Tech hub with corporate campus plazas; university and college campuses; GRT transit procurement"
+    },
+    "populationLabel": "257K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-5.1°C",
+        "Neige annuelle": "115 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "low",
+        "Société de transport": "Grand River Transit (GRT)"
+      },
+      "locations": [
+        "Victoria Park ledges",
+        "King Street plaza benches",
+        "Kitchener Market area"
+      ],
+      "note": "Tech hub with corporate campus plazas; university and college campuses; GRT transit procurement"
+    }
+  },
+  "windsor": {
+    "name": "Windsor",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/windsor",
+      "fr": "/fr/windsor"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-2.8°C",
+        "Annual snowfall": "100 cm",
+        "Frost depth": "1 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "Windsor Transit"
+      },
+      "locations": [
+        "Riverfront Trail plazas",
+        "Windsor University campus",
+        "Devonshire Mall exterior"
+      ],
+      "note": "Automotive industry HQs; US-border city with waterfront parks; University of Windsor campus"
+    },
+    "populationLabel": "230K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-2.8°C",
+        "Neige annuelle": "100 cm",
+        "Profondeur de gel": "1 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "Windsor Transit"
+      },
+      "locations": [
+        "Riverfront Trail plazas",
+        "Windsor University campus",
+        "Devonshire Mall exterior"
+      ],
+      "note": "Automotive industry HQs; US-border city with waterfront parks; University of Windsor campus"
+    }
+  },
+  "burlington": {
+    "name": "Burlington",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/burlington",
+      "fr": "/fr/burlington"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-3.8°C",
+        "Annual snowfall": "110 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "Burlington Transit",
+        "Transit shelters": "410"
+      },
+      "locations": [
+        "Spencer Smith Park waterfront",
+        "Burlington Performing Arts Centre plaza",
+        "Mapleview Mall transit hub",
+        "downtown Brant Street ledges"
+      ],
+      "note": "Lake Ontario waterfront tourism + retail mix; Halton Region procurement; downtown heritage zone with strict visual approval"
+    },
+    "populationLabel": "187K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-3.8°C",
+        "Neige annuelle": "110 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "Burlington Transit",
+        "Abribus": "410"
+      },
+      "locations": [
+        "Spencer Smith Park waterfront",
+        "Burlington Performing Arts Centre plaza",
+        "Mapleview Mall transit hub",
+        "downtown Brant Street ledges"
+      ],
+      "note": "Lake Ontario waterfront tourism + retail mix; Halton Region procurement; downtown heritage zone with strict visual approval"
+    }
+  },
+  "greater-sudbury": {
+    "name": "Greater Sudbury",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/greater-sudbury",
+      "fr": "/fr/greater-sudbury"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7A",
+        "Average winter": "-12.4°C",
+        "Annual snowfall": "257 cm",
+        "Frost depth": "1.7 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "Bell Park civic plaza",
+        "New Sudbury Centre",
+        "Laurentian University campus"
+      ],
+      "note": "Northern Ontario mining hub; Shield bedrock construction; Laurentian University campus; bilingual French community"
+    },
+    "populationLabel": "166K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7A",
+        "Hiver moyen": "-12.4°C",
+        "Neige annuelle": "257 cm",
+        "Profondeur de gel": "1.7 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "Bell Park civic plaza",
+        "New Sudbury Centre",
+        "Laurentian University campus"
+      ],
+      "note": "Northern Ontario mining hub; Shield bedrock construction; Laurentian University campus; bilingual French community"
+    }
+  },
+  "oshawa": {
+    "name": "Oshawa",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/oshawa",
+      "fr": "/fr/oshawa"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-5.5°C",
+        "Annual snowfall": "149 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "moderate"
+      },
+      "locations": [
+        "Downtown plaza benches",
+        "UOIT campus",
+        "Tribute Communities Centre plaza"
+      ],
+      "note": "Durham Region east-end hub; automotive industry; Ontario Tech University campus; heavy lake-effect snow"
+    },
+    "populationLabel": "166K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-5.5°C",
+        "Neige annuelle": "149 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "moderate"
+      },
+      "locations": [
+        "Downtown plaza benches",
+        "UOIT campus",
+        "Tribute Communities Centre plaza"
+      ],
+      "note": "Durham Region east-end hub; automotive industry; Ontario Tech University campus; heavy lake-effect snow"
+    }
+  },
+  "barrie": {
+    "name": "Barrie",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/barrie",
+      "fr": "/fr/barrie"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-7.8°C",
+        "Annual snowfall": "289 cm",
+        "Frost depth": "1.3 m",
+        "Corrosion risk": "moderate"
+      },
+      "locations": [
+        "Barrie Waterfront park",
+        "Centennial Park plaza",
+        "Georgian Mall exterior"
+      ],
+      "note": "Lake Simcoe heavy snow belt; Georgian Bay tourism; waterfront park redevelopment"
+    },
+    "populationLabel": "153K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-7.8°C",
+        "Neige annuelle": "289 cm",
+        "Profondeur de gel": "1.3 m",
+        "Risque de corrosion": "moderate"
+      },
+      "locations": [
+        "Barrie Waterfront park",
+        "Centennial Park plaza",
+        "Georgian Mall exterior"
+      ],
+      "note": "Lake Simcoe heavy snow belt; Georgian Bay tourism; waterfront park redevelopment"
+    }
+  },
+  "st-catharines": {
+    "name": "St. Catharines",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/st-catharines",
+      "fr": "/fr/st-catharines"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-3.9°C",
+        "Annual snowfall": "132 cm",
+        "Frost depth": "1.1 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "Niagara Region Transit"
+      },
+      "locations": [
+        "Meridian Centre plaza",
+        "Downtown core pedestrian zone",
+        "Brock University campus"
+      ],
+      "note": "Niagara Peninsula; heavy lake-effect snow from Lake Ontario; Brock University campus; downtown pedestrian renewal"
+    },
+    "populationLabel": "142K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-3.9°C",
+        "Neige annuelle": "132 cm",
+        "Profondeur de gel": "1.1 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "Niagara Region Transit"
+      },
+      "locations": [
+        "Meridian Centre plaza",
+        "Downtown core pedestrian zone",
+        "Brock University campus"
+      ],
+      "note": "Niagara Peninsula; heavy lake-effect snow from Lake Ontario; Brock University campus; downtown pedestrian renewal"
+    }
+  },
+  "cambridge": {
+    "name": "Cambridge",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/cambridge",
+      "fr": "/fr/cambridge"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-5°C",
+        "Annual snowfall": "118 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "low",
+        "Transit authority": "Grand River Transit (GRT)"
+      },
+      "locations": [
+        "Historic Galt downtown",
+        "Hespeler Road commercial",
+        "Cambridge Centre mall"
+      ],
+      "note": "Tri-city GRT network; historic Galt downtown heritage stone; automotive and manufacturing industry"
+    },
+    "populationLabel": "138K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-5°C",
+        "Neige annuelle": "118 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "low",
+        "Société de transport": "Grand River Transit (GRT)"
+      },
+      "locations": [
+        "Historic Galt downtown",
+        "Hespeler Road commercial",
+        "Cambridge Centre mall"
+      ],
+      "note": "Tri-city GRT network; historic Galt downtown heritage stone; automotive and manufacturing industry"
+    }
+  },
+  "kingston": {
+    "name": "Kingston",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/kingston",
+      "fr": "/fr/kingston"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-6.6°C",
+        "Annual snowfall": "178 cm",
+        "Frost depth": "1.3 m",
+        "Corrosion risk": "moderate"
+      },
+      "locations": [
+        "Confederation Place park",
+        "Princess Street heritage core",
+        "Queens University campus"
+      ],
+      "note": "Historic limestone city; Queen's University campus; federal government buildings; Lake Ontario and St. Lawrence River proximity"
+    },
+    "populationLabel": "132K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-6.6°C",
+        "Neige annuelle": "178 cm",
+        "Profondeur de gel": "1.3 m",
+        "Risque de corrosion": "moderate"
+      },
+      "locations": [
+        "Confederation Place park",
+        "Princess Street heritage core",
+        "Queens University campus"
+      ],
+      "note": "Historic limestone city; Queen's University campus; federal government buildings; Lake Ontario and St. Lawrence River proximity"
+    }
+  },
+  "guelph": {
+    "name": "Guelph",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/guelph",
+      "fr": "/fr/guelph"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-5.7°C",
+        "Annual snowfall": "125 cm",
+        "Frost depth": "1.2 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "Baker Street plaza",
+        "University of Guelph campus",
+        "Stone Road Mall exterior"
+      ],
+      "note": "University of Guelph agricultural hub; downtown heritage limestone buildings; GRT transit service"
+    },
+    "populationLabel": "132K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-5.7°C",
+        "Neige annuelle": "125 cm",
+        "Profondeur de gel": "1.2 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "Baker Street plaza",
+        "University of Guelph campus",
+        "Stone Road Mall exterior"
+      ],
+      "note": "University of Guelph agricultural hub; downtown heritage limestone buildings; GRT transit service"
+    }
+  },
+  "thunder-bay": {
+    "name": "Thunder Bay",
+    "province": "ontario",
+    "code": "ON",
+    "paths": {
+      "en": "/thunder-bay",
+      "fr": "/fr/thunder-bay"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7A",
+        "Average winter": "-13.6°C",
+        "Annual snowfall": "181 cm",
+        "Frost depth": "1.9 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "Prince Arthur's Landing waterfront",
+        "Downtown Thunder Bay",
+        "Confederation College campus"
+      ],
+      "note": "Northwestern Ontario gateway; Port of Thunder Bay; Confederation College; Zone 7A northern cold"
+    },
+    "populationLabel": "108K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7A",
+        "Hiver moyen": "-13.6°C",
+        "Neige annuelle": "181 cm",
+        "Profondeur de gel": "1.9 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "Prince Arthur's Landing waterfront",
+        "Downtown Thunder Bay",
+        "Confederation College campus"
+      ],
+      "note": "Northwestern Ontario gateway; Port of Thunder Bay; Confederation College; Zone 7A northern cold"
+    }
+  },
+  "charlottetown": {
+    "name": "Charlottetown",
+    "province": "prince-edward-island",
+    "code": "PE",
+    "paths": {
+      "en": "/charlottetown",
+      "fr": "/fr/charlottetown"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-7.6°C",
+        "Annual snowfall": "336 cm",
+        "Frost depth": "1.3 m",
+        "Corrosion risk": "very high"
+      },
+      "locations": [
+        "Confederation Landing Park",
+        "Victoria Row heritage district",
+        "UPEI campus"
+      ],
+      "note": "Island capital; Confederation heritage sites; tourism economy; surrounded by saltwater; UPEI campus"
+    },
+    "populationLabel": "40K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-7.6°C",
+        "Neige annuelle": "336 cm",
+        "Profondeur de gel": "1.3 m",
+        "Risque de corrosion": "very high"
+      },
+      "locations": [
+        "Confederation Landing Park",
+        "Victoria Row heritage district",
+        "UPEI campus"
+      ],
+      "note": "Island capital; Confederation heritage sites; tourism economy; surrounded by saltwater; UPEI campus"
+    }
+  },
+  "montreal": {
+    "name": "Montréal",
+    "province": "quebec",
+    "code": "QC",
+    "paths": {
+      "en": "/montreal",
+      "fr": "/fr/montreal"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-9.2°C",
+        "Annual snowfall": "209 cm",
+        "Frost depth": "1.5 m",
+        "Corrosion risk": "high",
+        "Transit authority": "Société de transport de Montréal (STM)",
+        "Transit shelters": "3,200"
+      },
+      "locations": [
+        "Vieux-Montréal stone plazas",
+        "Place des Arts",
+        "Plateau Mont-Royal benches",
+        "Quartier des Spectacles"
+      ],
+      "note": "Heritage stone hardscape requires conservation-grade discreet deterrents; STM procurement; FR-language compliance for all signage"
+    },
+    "populationLabel": "1.8M",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-9.2°C",
+        "Neige annuelle": "209 cm",
+        "Profondeur de gel": "1.5 m",
+        "Risque de corrosion": "high",
+        "Société de transport": "Société de transport de Montréal (STM)",
+        "Abribus": "3,200"
+      },
+      "locations": [
+        "Vieux-Montréal stone plazas",
+        "Place des Arts",
+        "Plateau Mont-Royal benches",
+        "Quartier des Spectacles"
+      ],
+      "note": "Heritage stone hardscape requires conservation-grade discreet deterrents; STM procurement; FR-language compliance for all signage"
+    }
+  },
+  "quebec-city": {
+    "name": "Quebec City",
+    "province": "quebec",
+    "code": "QC",
+    "paths": {
+      "en": "/quebec-city",
+      "fr": "/fr/quebec-city"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7",
+        "Average winter": "-10.5°C",
+        "Annual snowfall": "303 cm",
+        "Frost depth": "1.8 m",
+        "Corrosion risk": "high",
+        "Transit authority": "Réseau de transport de la Capitale (RTC)",
+        "Transit shelters": "980"
+      },
+      "locations": [
+        "Vieux-Québec walls",
+        "Place D'Youville",
+        "Saint-Roch",
+        "Grande Allée"
+      ],
+      "note": "UNESCO World Heritage Site (fortifications); discreet bronze-patina deterrents only; FR-language signage; highest annual snowfall in build"
+    },
+    "populationLabel": "542K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7",
+        "Hiver moyen": "-10.5°C",
+        "Neige annuelle": "303 cm",
+        "Profondeur de gel": "1.8 m",
+        "Risque de corrosion": "high",
+        "Société de transport": "Réseau de transport de la Capitale (RTC)",
+        "Abribus": "980"
+      },
+      "locations": [
+        "Vieux-Québec walls",
+        "Place D'Youville",
+        "Saint-Roch",
+        "Grande Allée"
+      ],
+      "note": "UNESCO World Heritage Site (fortifications); discreet bronze-patina deterrents only; FR-language signage; highest annual snowfall in build"
+    }
+  },
+  "laval": {
+    "name": "Laval",
+    "province": "quebec",
+    "code": "QC",
+    "paths": {
+      "en": "/laval",
+      "fr": "/fr/laval"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 5",
+        "Average winter": "-10.2°C",
+        "Annual snowfall": "195 cm",
+        "Frost depth": "1.6 m",
+        "Corrosion risk": "moderate",
+        "Transit authority": "Société de transport de Laval (STL)",
+        "Transit shelters": "920"
+      },
+      "locations": [
+        "Carrefour Laval transit hub",
+        "Centropolis entertainment district",
+        "Cosmodome plaza",
+        "Vieux-Sainte-Rose heritage village"
+      ],
+      "note": "Greater Montréal north-shore city; bilingual FR-first; STL transit + Place Bell entertainment complex; heritage Vieux-Sainte-Rose zone"
+    },
+    "populationLabel": "438K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 5",
+        "Hiver moyen": "-10.2°C",
+        "Neige annuelle": "195 cm",
+        "Profondeur de gel": "1.6 m",
+        "Risque de corrosion": "moderate",
+        "Société de transport": "Société de transport de Laval (STL)",
+        "Abribus": "920"
+      },
+      "locations": [
+        "Carrefour Laval transit hub",
+        "Centropolis entertainment district",
+        "Cosmodome plaza",
+        "Vieux-Sainte-Rose heritage village"
+      ],
+      "note": "Greater Montréal north-shore city; bilingual FR-first; STL transit + Place Bell entertainment complex; heritage Vieux-Sainte-Rose zone"
+    }
+  },
+  "gatineau": {
+    "name": "Gatineau",
+    "province": "quebec",
+    "code": "QC",
+    "paths": {
+      "en": "/gatineau",
+      "fr": "/fr/gatineau"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-10.3°C",
+        "Annual snowfall": "227 cm",
+        "Frost depth": "1.5 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "Aylmer waterfront",
+        "Gatineau Park trail entrances",
+        "Hull civic plazas"
+      ],
+      "note": "Ottawa-Gatineau federal capital region; NCC (National Capital Commission) jurisdiction; bilingual FR-EN; federal procurement"
+    },
+    "populationLabel": "291K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-10.3°C",
+        "Neige annuelle": "227 cm",
+        "Profondeur de gel": "1.5 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "Aylmer waterfront",
+        "Gatineau Park trail entrances",
+        "Hull civic plazas"
+      ],
+      "note": "Ottawa-Gatineau federal capital region; NCC (National Capital Commission) jurisdiction; bilingual FR-EN; federal procurement"
+    }
+  },
+  "sherbrooke": {
+    "name": "Sherbrooke",
+    "province": "quebec",
+    "code": "QC",
+    "paths": {
+      "en": "/sherbrooke",
+      "fr": "/fr/sherbrooke"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-10.5°C",
+        "Annual snowfall": "306 cm",
+        "Frost depth": "1.5 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "Place de la Cité plaza",
+        "Downtown Sherbrooke",
+        "Université de Sherbrooke campus"
+      ],
+      "note": "Eastern Townships hub; Université de Sherbrooke; bilingual city; 306 cm annual snowfall; all documentation in French"
+    },
+    "populationLabel": "173K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-10.5°C",
+        "Neige annuelle": "306 cm",
+        "Profondeur de gel": "1.5 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "Place de la Cité plaza",
+        "Downtown Sherbrooke",
+        "Université de Sherbrooke campus"
+      ],
+      "note": "Eastern Townships hub; Université de Sherbrooke; bilingual city; 306 cm annual snowfall; all documentation in French"
+    }
+  },
+  "saguenay": {
+    "name": "Saguenay",
+    "province": "quebec",
+    "code": "QC",
+    "paths": {
+      "en": "/saguenay",
+      "fr": "/fr/saguenay"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7A",
+        "Average winter": "-15.1°C",
+        "Annual snowfall": "359 cm",
+        "Frost depth": "2 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "Place du Royaume plaza",
+        "Chicoutimi waterfront",
+        "UQAC campus"
+      ],
+      "note": "Northern Quebec francophone city; UQAC campus; 359 cm annual snowfall; Zone 7A deep freeze; all documentation in French"
+    },
+    "populationLabel": "158K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7A",
+        "Hiver moyen": "-15.1°C",
+        "Neige annuelle": "359 cm",
+        "Profondeur de gel": "2 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "Place du Royaume plaza",
+        "Chicoutimi waterfront",
+        "UQAC campus"
+      ],
+      "note": "Northern Quebec francophone city; UQAC campus; 359 cm annual snowfall; Zone 7A deep freeze; all documentation in French"
+    }
+  },
+  "trois-rivieres": {
+    "name": "Trois-Rivières",
+    "province": "quebec",
+    "code": "QC",
+    "paths": {
+      "en": "/trois-rivieres",
+      "fr": "/fr/trois-rivieres"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 6",
+        "Average winter": "-10.8°C",
+        "Annual snowfall": "271 cm",
+        "Frost depth": "1.6 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "Place du Marché heritage plaza",
+        "UQTR campus",
+        "Vieux-Trois-Rivières"
+      ],
+      "note": "Heritage St. Lawrence city; UQTR campus; Vieux-Trois-Rivières historic district; all documentation in French"
+    },
+    "populationLabel": "140K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 6",
+        "Hiver moyen": "-10.8°C",
+        "Neige annuelle": "271 cm",
+        "Profondeur de gel": "1.6 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "Place du Marché heritage plaza",
+        "UQTR campus",
+        "Vieux-Trois-Rivières"
+      ],
+      "note": "Heritage St. Lawrence city; UQTR campus; Vieux-Trois-Rivières historic district; all documentation in French"
+    }
+  },
+  "saskatoon": {
+    "name": "Saskatoon",
+    "province": "saskatchewan",
+    "code": "SK",
+    "paths": {
+      "en": "/saskatoon",
+      "fr": "/fr/saskatoon"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7A",
+        "Average winter": "-16.9°C",
+        "Annual snowfall": "97 cm",
+        "Frost depth": "2.1 m",
+        "Corrosion risk": "low",
+        "Transit authority": "Saskatoon Transit"
+      },
+      "locations": [
+        "Broadway Bridge area",
+        "River Landing plaza",
+        "U of S campus"
+      ],
+      "note": "Prairie city; deep freeze Zone 7A; University of Saskatchewan campus plazas; River Landing civic development"
+    },
+    "populationLabel": "273K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7A",
+        "Hiver moyen": "-16.9°C",
+        "Neige annuelle": "97 cm",
+        "Profondeur de gel": "2.1 m",
+        "Risque de corrosion": "low",
+        "Société de transport": "Saskatoon Transit"
+      },
+      "locations": [
+        "Broadway Bridge area",
+        "River Landing plaza",
+        "U of S campus"
+      ],
+      "note": "Prairie city; deep freeze Zone 7A; University of Saskatchewan campus plazas; River Landing civic development"
+    }
+  },
+  "regina": {
+    "name": "Regina",
+    "province": "saskatchewan",
+    "code": "SK",
+    "paths": {
+      "en": "/regina",
+      "fr": "/fr/regina"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7A",
+        "Average winter": "-14.4°C",
+        "Annual snowfall": "107 cm",
+        "Frost depth": "2 m",
+        "Corrosion risk": "low",
+        "Transit authority": "Regina Transit"
+      },
+      "locations": [
+        "Wascana Park plaza",
+        "Victoria Park benches",
+        "Cornwall Centre exterior"
+      ],
+      "note": "Provincial capital; Zone 7A prairie frost; Wascana Centre civic grounds; U of R campus"
+    },
+    "populationLabel": "226K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7A",
+        "Hiver moyen": "-14.4°C",
+        "Neige annuelle": "107 cm",
+        "Profondeur de gel": "2 m",
+        "Risque de corrosion": "low",
+        "Société de transport": "Regina Transit"
+      },
+      "locations": [
+        "Wascana Park plaza",
+        "Victoria Park benches",
+        "Cornwall Centre exterior"
+      ],
+      "note": "Provincial capital; Zone 7A prairie frost; Wascana Centre civic grounds; U of R campus"
+    }
+  },
+  "whitehorse": {
+    "name": "Whitehorse",
+    "province": "yukon",
+    "code": "YT",
+    "paths": {
+      "en": "/whitehorse",
+      "fr": "/fr/whitehorse"
+    },
+    "en": {
+      "specs": {
+        "Climate zone": "Zone 7B",
+        "Average winter": "-18°C",
+        "Annual snowfall": "145 cm",
+        "Frost depth": "2.4 m",
+        "Corrosion risk": "low"
+      },
+      "locations": [
+        "Rotary Peace Park plaza",
+        "Downtown Whitehorse",
+        "Yukon College campus"
+      ],
+      "note": "Territorial capital; Zone 7B extreme cold; permafrost edge conditions; Yukon government buildings"
+    },
+    "populationLabel": "28K",
+    "fr": {
+      "specs": {
+        "Zone climatique": "Zone 7B",
+        "Hiver moyen": "-18°C",
+        "Neige annuelle": "145 cm",
+        "Profondeur de gel": "2.4 m",
+        "Risque de corrosion": "low"
+      },
+      "locations": [
+        "Rotary Peace Park plaza",
+        "Downtown Whitehorse",
+        "Yukon College campus"
+      ],
+      "note": "Territorial capital; Zone 7B extreme cold; permafrost edge conditions; Yukon government buildings"
+    }
+  }
+}

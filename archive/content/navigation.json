@@ -1,0 +1,656 @@
+{
+  "en": {
+    "header": {
+      "links": [
+        {
+          "label": "SKATESTOPPER.CA SKATE DETERRENT SOLUTIONS",
+          "href": "/"
+        },
+        {
+          "label": "(855) 70 - SKATE (75283)",
+          "href": "tel:18557075283"
+        },
+        {
+          "label": "Products",
+          "href": "/products"
+        },
+        {
+          "label": "Skate Stoppers",
+          "href": "/skate-stoppers"
+        },
+        {
+          "label": "Skateboard Deterrents for Ledges",
+          "href": "/skateboard-deterrents-for-ledges"
+        },
+        {
+          "label": "Skateboard Deterrents for Handrails",
+          "href": "/skateboard-deterrents-for-handrails"
+        },
+        {
+          "label": "Skateboard Deterrents for Benches",
+          "href": "/skateboard-deterrents-for-benches"
+        },
+        {
+          "label": "Skateboard Deterrents for Concrete",
+          "href": "/skateboard-deterrents-for-concrete"
+        },
+        {
+          "label": "Skateboard Deterrents for Sidewalks",
+          "href": "/skateboard-deterrents-for-sidewalks"
+        },
+        {
+          "label": "Industries",
+          "href": "/industries"
+        },
+        {
+          "label": "Municipalities & Parks",
+          "href": "/municipalities-parks"
+        },
+        {
+          "label": "Transit Authorities",
+          "href": "/transit-authorities"
+        },
+        {
+          "label": "Schools & Universities",
+          "href": "/schools-universities"
+        },
+        {
+          "label": "Commercial Real Estate",
+          "href": "/commercial-real-estate"
+        },
+        {
+          "label": "Retail Storefronts",
+          "href": "/retail-storefronts"
+        },
+        {
+          "label": "Condominiums & HOAs",
+          "href": "/condominiums-hoas"
+        },
+        {
+          "label": "Government & Heritage Buildings",
+          "href": "/government-heritage"
+        },
+        {
+          "label": "Cities",
+          "href": "/cities"
+        },
+        {
+          "label": "Resources",
+          "href": "/blog"
+        },
+        {
+          "label": "About",
+          "href": "/about"
+        },
+        {
+          "label": "FAQ",
+          "href": "/faq"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        },
+        {
+          "label": "FR",
+          "href": "/fr"
+        },
+        {
+          "label": "Request a Quote",
+          "href": "/contact"
+        }
+      ],
+      "blocks": [
+        "SKATESTOPPER.CA",
+        "SKATE DETERRENT SOLUTIONS",
+        "(855) 70 - SKATE (75283)",
+        "Products",
+        "Skate Stoppers",
+        "Skateboard Deterrents for Ledges",
+        "Skateboard Deterrents for Handrails",
+        "Skateboard Deterrents for Benches",
+        "Skateboard Deterrents for Concrete",
+        "Skateboard Deterrents for Sidewalks",
+        "Industries",
+        "Municipalities & Parks",
+        "Transit Authorities",
+        "Schools & Universities",
+        "Commercial Real Estate",
+        "Retail Storefronts",
+        "Condominiums & HOAs",
+        "Government & Heritage Buildings",
+        "Cities",
+        "Resources",
+        "About",
+        "FAQ",
+        "Contact",
+        "FR",
+        "Request a Quote"
+      ]
+    },
+    "footer": {
+      "links": [
+        {
+          "label": "Get my assessment →",
+          "href": "/contact"
+        },
+        {
+          "label": "SkateStopper .ca Skate deterrent solutions",
+          "href": "/"
+        },
+        {
+          "label": "Skate Stoppers",
+          "href": "/skate-stoppers"
+        },
+        {
+          "label": "Skateboard Deterrents for Ledges",
+          "href": "/skateboard-deterrents-for-ledges"
+        },
+        {
+          "label": "Skateboard Deterrents for Handrails",
+          "href": "/skateboard-deterrents-for-handrails"
+        },
+        {
+          "label": "Skateboard Deterrents for Benches",
+          "href": "/skateboard-deterrents-for-benches"
+        },
+        {
+          "label": "Skateboard Deterrents for Concrete",
+          "href": "/skateboard-deterrents-for-concrete"
+        },
+        {
+          "label": "Skateboard Deterrents for Sidewalks",
+          "href": "/skateboard-deterrents-for-sidewalks"
+        },
+        {
+          "label": "Municipalities & Parks",
+          "href": "/municipalities-parks"
+        },
+        {
+          "label": "Transit Authorities",
+          "href": "/transit-authorities"
+        },
+        {
+          "label": "Schools & Universities",
+          "href": "/schools-universities"
+        },
+        {
+          "label": "Commercial Real Estate",
+          "href": "/commercial-real-estate"
+        },
+        {
+          "label": "About Us",
+          "href": "/about"
+        },
+        {
+          "label": "Resources",
+          "href": "/blog"
+        },
+        {
+          "label": "Contact Us",
+          "href": "/contact"
+        },
+        {
+          "label": "(855) 70 - SKATE (75283)",
+          "href": "tel:18557075283"
+        },
+        {
+          "label": "info@skatestopper.ca",
+          "href": "mailto:info@skatestopper.ca"
+        },
+        {
+          "label": "Anti-Skateboard Devices",
+          "href": "/anti-skateboard-devices"
+        },
+        {
+          "label": "Skate Deterrents",
+          "href": "/skate-deterrents"
+        },
+        {
+          "label": "Skateboard Deterrents for Walls",
+          "href": "/skateboard-deterrents-for-walls"
+        },
+        {
+          "label": "Skate Stops",
+          "href": "/skate-stops"
+        },
+        {
+          "label": "Skateboard Stoppers",
+          "href": "/skateboard-stoppers"
+        },
+        {
+          "label": "No-Skateboarding Signs and Physical Deterrents",
+          "href": "/no-skateboarding-signs"
+        },
+        {
+          "label": "Stainless Steel Skateboard Deterrents",
+          "href": "/stainless-steel-skateboard-deterrents"
+        },
+        {
+          "label": "Skateboard Grind Deterrents",
+          "href": "/skateboard-grind-deterrents"
+        },
+        {
+          "label": "Decorative Skate Stoppers",
+          "href": "/decorative-skate-stoppers"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms"
+        }
+      ],
+      "blocks": [
+        "Free site assessment.",
+        {
+          "p": "Send us your address — we reply with specs, install method, and lead time. No obligation."
+        },
+        "Get my assessment →",
+        "SkateStopper",
+        ".ca",
+        "Skate deterrent solutions",
+        {
+          "p": "Canadian-built skate stoppers, ledge deterrents, and handrail stops — engineered for our climate, shipped coast to coast."
+        },
+        {
+          "h4": "Solutions"
+        },
+        {
+          "li": "Skate Stoppers"
+        },
+        {
+          "li": "Skateboard Deterrents for Ledges"
+        },
+        {
+          "li": "Skateboard Deterrents for Handrails"
+        },
+        {
+          "li": "Skateboard Deterrents for Benches"
+        },
+        {
+          "li": "Skateboard Deterrents for Concrete"
+        },
+        {
+          "li": "Skateboard Deterrents for Sidewalks"
+        },
+        {
+          "h4": "Industries"
+        },
+        {
+          "li": "Municipalities & Parks"
+        },
+        {
+          "li": "Transit Authorities"
+        },
+        {
+          "li": "Schools & Universities"
+        },
+        {
+          "li": "Commercial Real Estate"
+        },
+        {
+          "h4": "Company"
+        },
+        {
+          "li": "About Us"
+        },
+        {
+          "li": "Resources"
+        },
+        {
+          "li": "Contact Us"
+        },
+        "(855) 70 - SKATE (75283)",
+        "info@skatestopper.ca",
+        "Mon–Fri · 8:00–17:00 EST",
+        {
+          "h4": "Popular Topics"
+        },
+        "Anti-Skateboard Devices",
+        "Skate Deterrents",
+        "Skateboard Deterrents for Walls",
+        "Skate Stops",
+        "Skateboard Stoppers",
+        "No-Skateboarding Signs and Physical Deterrents",
+        "Stainless Steel Skateboard Deterrents",
+        "Skateboard Grind Deterrents",
+        "Decorative Skate Stoppers",
+        "1-business-day quote response",
+        "OBC 3.4.6.5 / CNB 9.8.7.4 compliant",
+        "Shipped to every Canadian province + territory",
+        "© 2026 Skatestopper.ca. All rights reserved.",
+        "Privacy",
+        "Terms"
+      ]
+    }
+  },
+  "fr": {
+    "header": {
+      "links": [
+        {
+          "label": "SKATESTOPPER.CA SOLUTIONS ANTI-PLANCHE",
+          "href": "/fr"
+        },
+        {
+          "label": "(855) 70 - SKATE (75283)",
+          "href": "tel:18557075283"
+        },
+        {
+          "label": "Produits",
+          "href": "/fr/produits"
+        },
+        {
+          "label": "Bloque-skate",
+          "href": "/fr/bloque-skate"
+        },
+        {
+          "label": "Dissuasifs skateboard pour rebords",
+          "href": "/fr/dissuasifs-skateboard-pour-rebords"
+        },
+        {
+          "label": "Dissuasifs skateboard pour mains courantes",
+          "href": "/fr/dissuasifs-skateboard-pour-mains-courantes"
+        },
+        {
+          "label": "Dissuasifs skateboard pour bancs",
+          "href": "/fr/dissuasifs-skateboard-pour-bancs"
+        },
+        {
+          "label": "Dissuasifs skateboard pour béton",
+          "href": "/fr/dissuasifs-skateboard-pour-beton"
+        },
+        {
+          "label": "Dissuasifs skateboard pour trottoirs",
+          "href": "/fr/dissuasifs-skateboard-pour-trottoirs"
+        },
+        {
+          "label": "Industries",
+          "href": "/fr/secteurs"
+        },
+        {
+          "label": "Municipalités et parcs",
+          "href": "/fr/municipalites-parcs"
+        },
+        {
+          "label": "Autorités de transport",
+          "href": "/fr/autorites-transport"
+        },
+        {
+          "label": "Écoles et universités",
+          "href": "/fr/ecoles-universites"
+        },
+        {
+          "label": "Immobilier commercial",
+          "href": "/fr/immobilier-commercial"
+        },
+        {
+          "label": "Commerces de détail",
+          "href": "/fr/commerces-detail"
+        },
+        {
+          "label": "Copropriétés et HOA",
+          "href": "/fr/coproprietes"
+        },
+        {
+          "label": "Gouvernement et patrimoine",
+          "href": "/fr/gouvernement-patrimoine"
+        },
+        {
+          "label": "Villes",
+          "href": "/fr/villes"
+        },
+        {
+          "label": "Ressources",
+          "href": "/fr/blogue"
+        },
+        {
+          "label": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "label": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "label": "Contact",
+          "href": "/fr/nous-joindre"
+        },
+        {
+          "label": "EN",
+          "href": "/"
+        },
+        {
+          "label": "Demander un devis",
+          "href": "/fr/nous-joindre"
+        }
+      ],
+      "blocks": [
+        "SKATESTOPPER.CA",
+        "SOLUTIONS ANTI-PLANCHE",
+        "(855) 70 - SKATE (75283)",
+        "Produits",
+        "Bloque-skate",
+        "Dissuasifs skateboard pour rebords",
+        "Dissuasifs skateboard pour mains courantes",
+        "Dissuasifs skateboard pour bancs",
+        "Dissuasifs skateboard pour béton",
+        "Dissuasifs skateboard pour trottoirs",
+        "Industries",
+        "Municipalités et parcs",
+        "Autorités de transport",
+        "Écoles et universités",
+        "Immobilier commercial",
+        "Commerces de détail",
+        "Copropriétés et HOA",
+        "Gouvernement et patrimoine",
+        "Villes",
+        "Ressources",
+        "À propos",
+        "FAQ",
+        "Contact",
+        "EN",
+        "Demander un devis"
+      ]
+    },
+    "footer": {
+      "links": [
+        {
+          "label": "Obtenir mon évaluation →",
+          "href": "/fr/nous-joindre"
+        },
+        {
+          "label": "SkateStopper .ca Solutions anti-planche",
+          "href": "/fr"
+        },
+        {
+          "label": "Bloque-skate",
+          "href": "/fr/bloque-skate"
+        },
+        {
+          "label": "Dissuasifs skateboard pour rebords",
+          "href": "/fr/dissuasifs-skateboard-pour-rebords"
+        },
+        {
+          "label": "Dissuasifs skateboard pour mains courantes",
+          "href": "/fr/dissuasifs-skateboard-pour-mains-courantes"
+        },
+        {
+          "label": "Dissuasifs skateboard pour bancs",
+          "href": "/fr/dissuasifs-skateboard-pour-bancs"
+        },
+        {
+          "label": "Dissuasifs skateboard pour béton",
+          "href": "/fr/dissuasifs-skateboard-pour-beton"
+        },
+        {
+          "label": "Dissuasifs skateboard pour trottoirs",
+          "href": "/fr/dissuasifs-skateboard-pour-trottoirs"
+        },
+        {
+          "label": "Municipalités et parcs",
+          "href": "/fr/municipalites-parcs"
+        },
+        {
+          "label": "Autorités de transport",
+          "href": "/fr/autorites-transport"
+        },
+        {
+          "label": "Écoles et universités",
+          "href": "/fr/ecoles-universites"
+        },
+        {
+          "label": "Immobilier commercial",
+          "href": "/fr/immobilier-commercial"
+        },
+        {
+          "label": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "label": "Ressources",
+          "href": "/fr/blogue"
+        },
+        {
+          "label": "Nous joindre",
+          "href": "/fr/nous-joindre"
+        },
+        {
+          "label": "(855) 70 - SKATE (75283)",
+          "href": "tel:18557075283"
+        },
+        {
+          "label": "info@skatestopper.ca",
+          "href": "mailto:info@skatestopper.ca"
+        },
+        {
+          "label": "Dispositifs anti-planche à roulettes",
+          "href": "/fr/dispositifs-anti-planche"
+        },
+        {
+          "label": "Dissuasifs de skate",
+          "href": "/fr/dissuasifs-de-skate"
+        },
+        {
+          "label": "Dissuasifs anti-planche pour murs",
+          "href": "/fr/dissuasifs-anti-skate-pour-murs"
+        },
+        {
+          "label": "Arrêts skate",
+          "href": "/fr/arrets-skate"
+        },
+        {
+          "label": "Bloque-skateboard",
+          "href": "/fr/bloque-skateboard"
+        },
+        {
+          "label": "Panneaux d'interdiction de skateboard et dissuasifs physiques",
+          "href": "/fr/panneaux-interdiction-skateboard"
+        },
+        {
+          "label": "Dissuasifs anti-planche à roulettes en inox",
+          "href": "/fr/dissuasifs-anti-planche-en-inox"
+        },
+        {
+          "label": "Dissuasifs anti-grind pour skateboard",
+          "href": "/fr/dissuasifs-anti-grind-skateboard"
+        },
+        {
+          "label": "Bloque-skate décoratifs",
+          "href": "/fr/bloque-skate-decoratifs"
+        },
+        {
+          "label": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "label": "Conditions",
+          "href": "/fr/conditions"
+        }
+      ],
+      "blocks": [
+        "Évaluation de site gratuite.",
+        {
+          "p": "Envoyez-nous votre adresse — nous répondons avec spécifications, méthode et délai. Sans engagement."
+        },
+        "Obtenir mon évaluation →",
+        "SkateStopper",
+        ".ca",
+        "Solutions anti-planche",
+        {
+          "p": "Bloque-skate, dissuasifs de rebord et arrêts de main courante fabriqués au Canada — conçus pour notre climat, livrés d’un océan à l’autre."
+        },
+        {
+          "h4": "Solutions"
+        },
+        {
+          "li": "Bloque-skate"
+        },
+        {
+          "li": "Dissuasifs skateboard pour rebords"
+        },
+        {
+          "li": "Dissuasifs skateboard pour mains courantes"
+        },
+        {
+          "li": "Dissuasifs skateboard pour bancs"
+        },
+        {
+          "li": "Dissuasifs skateboard pour béton"
+        },
+        {
+          "li": "Dissuasifs skateboard pour trottoirs"
+        },
+        {
+          "h4": "Secteurs"
+        },
+        {
+          "li": "Municipalités et parcs"
+        },
+        {
+          "li": "Autorités de transport"
+        },
+        {
+          "li": "Écoles et universités"
+        },
+        {
+          "li": "Immobilier commercial"
+        },
+        {
+          "h4": "Société"
+        },
+        {
+          "li": "À propos"
+        },
+        {
+          "li": "Ressources"
+        },
+        {
+          "li": "Nous joindre"
+        },
+        "(855) 70 - SKATE (75283)",
+        "info@skatestopper.ca",
+        "Lun–Ven · 8h00–17h00 HE",
+        {
+          "h4": "Sujets populaires"
+        },
+        "Dispositifs anti-planche à roulettes",
+        "Dissuasifs de skate",
+        "Dissuasifs anti-planche pour murs",
+        "Arrêts skate",
+        "Bloque-skateboard",
+        "Panneaux d'interdiction de skateboard et dissuasifs physiques",
+        "Dissuasifs anti-planche à roulettes en inox",
+        "Dissuasifs anti-grind pour skateboard",
+        "Bloque-skate décoratifs",
+        "Devis sous un jour ouvrable",
+        "Conforme au CBO 3.4.6.5 / CNB 9.8.7.4",
+        "Livré dans toutes les provinces et territoires",
+        "© 2026 Skatestopper.ca. Tous droits réservés.",
+        "Confidentialité",
+        "Conditions"
+      ]
+    }
+  }
+}

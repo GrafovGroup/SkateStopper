@@ -1,0 +1,40 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+Disallow: /_next
+
+User-Agent: GPTBot
+Allow: /
+Disallow: /admin
+Disallow: /api
+
+User-Agent: ClaudeBot
+Allow: /
+Disallow: /admin
+Disallow: /api
+
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /admin
+Disallow: /api
+
+User-Agent: Google-Extended
+Allow: /
+Disallow: /admin
+Disallow: /api
+
+User-Agent: CCBot
+Disallow: /
+
+User-Agent: anthropic-ai
+Allow: /
+Disallow: /admin
+Disallow: /api
+
+User-Agent: Applebot-Extended
+Allow: /
+Disallow: /admin
+Disallow: /api
+
+Sitemap: https://skatestopper.ca/sitemap.xml

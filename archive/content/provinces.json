@@ -1,0 +1,189 @@
+{
+  "alberta": {
+    "name": "Alberta",
+    "nameFr": "Alberta",
+    "paths": {
+      "en": "/alberta",
+      "fr": "/fr/alberta"
+    },
+    "cities": [
+      "calgary",
+      "edmonton",
+      "red-deer",
+      "lethbridge"
+    ],
+    "code": "AB"
+  },
+  "british-columbia": {
+    "name": "British Columbia",
+    "nameFr": "Colombie-Britannique",
+    "paths": {
+      "en": "/british-columbia",
+      "fr": "/fr/british-columbia"
+    },
+    "cities": [
+      "vancouver",
+      "surrey",
+      "burnaby",
+      "richmond-bc",
+      "abbotsford",
+      "kelowna",
+      "nanaimo",
+      "victoria",
+      "prince-george"
+    ],
+    "code": "BC"
+  },
+  "manitoba": {
+    "name": "Manitoba",
+    "nameFr": "Manitoba",
+    "paths": {
+      "en": "/manitoba",
+      "fr": "/fr/manitoba"
+    },
+    "cities": [
+      "winnipeg"
+    ],
+    "code": "MB"
+  },
+  "new-brunswick": {
+    "name": "New Brunswick",
+    "nameFr": "Nouveau-Brunswick",
+    "paths": {
+      "en": "/new-brunswick",
+      "fr": "/fr/new-brunswick"
+    },
+    "cities": [
+      "moncton",
+      "saint-john",
+      "fredericton"
+    ],
+    "code": "NB"
+  },
+  "newfoundland": {
+    "name": "Newfoundland & Labrador",
+    "nameFr": "Terre-Neuve-et-Labrador",
+    "paths": {
+      "en": "/newfoundland",
+      "fr": "/fr/newfoundland"
+    },
+    "cities": [
+      "st-johns-nl"
+    ],
+    "code": "NL"
+  },
+  "northwest-territories": {
+    "name": "Northwest Territories",
+    "nameFr": "Territoires du Nord-Ouest",
+    "paths": {
+      "en": "/northwest-territories",
+      "fr": "/fr/northwest-territories"
+    },
+    "cities": []
+  },
+  "nova-scotia": {
+    "name": "Nova Scotia",
+    "nameFr": "Nouvelle-Écosse",
+    "paths": {
+      "en": "/nova-scotia",
+      "fr": "/fr/nova-scotia"
+    },
+    "cities": [
+      "halifax"
+    ],
+    "code": "NS"
+  },
+  "nunavut": {
+    "name": "Nunavut",
+    "nameFr": "Nunavut",
+    "paths": {
+      "en": "/nunavut",
+      "fr": "/fr/nunavut"
+    },
+    "cities": []
+  },
+  "ontario": {
+    "name": "Ontario",
+    "nameFr": "Ontario",
+    "paths": {
+      "en": "/ontario",
+      "fr": "/fr/ontario"
+    },
+    "cities": [
+      "toronto",
+      "ottawa",
+      "mississauga",
+      "brampton",
+      "hamilton",
+      "london",
+      "markham",
+      "kitchener",
+      "windsor",
+      "burlington",
+      "greater-sudbury",
+      "oshawa",
+      "barrie",
+      "st-catharines",
+      "cambridge",
+      "kingston",
+      "guelph",
+      "thunder-bay"
+    ],
+    "code": "ON"
+  },
+  "prince-edward-island": {
+    "name": "Prince Edward Island",
+    "nameFr": "Île-du-Prince-Édouard",
+    "paths": {
+      "en": "/prince-edward-island",
+      "fr": "/fr/prince-edward-island"
+    },
+    "cities": [
+      "charlottetown"
+    ],
+    "code": "PE"
+  },
+  "quebec": {
+    "name": "Quebec",
+    "nameFr": "Québec",
+    "paths": {
+      "en": "/quebec",
+      "fr": "/fr/quebec"
+    },
+    "cities": [
+      "montreal",
+      "quebec-city",
+      "laval",
+      "gatineau",
+      "sherbrooke",
+      "saguenay",
+      "trois-rivieres"
+    ],
+    "code": "QC"
+  },
+  "saskatchewan": {
+    "name": "Saskatchewan",
+    "nameFr": "Saskatchewan",
+    "paths": {
+      "en": "/saskatchewan",
+      "fr": "/fr/saskatchewan"
+    },
+    "cities": [
+      "saskatoon",
+      "regina"
+    ],
+    "code": "SK"
+  },
+  "yukon": {
+    "name": "Yukon",
+    "nameFr": "Yukon",
+    "paths": {
+      "en": "/yukon",
+      "fr": "/fr/yukon"
+    },
+    "cities": [
+      "whitehorse"
+    ],
+    "code": "YT"
+  }
+}

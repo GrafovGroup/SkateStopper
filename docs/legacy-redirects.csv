@@ -1,0 +1,13 @@
+path,status,location,product_path,product_status,matches
+/pyramid-skate-stoppers,308,/skate-stoppers,/skate-stoppers,200,True
+/fr/bloque-skate-pyramide,308,/fr/bloque-skate,/fr/bloque-skate,200,True
+/round-top-ledge-stoppers,308,/skateboard-deterrents-for-ledges,/skateboard-deterrents-for-ledges,200,True
+/fr/bloque-rebord-dome,308,/fr/dissuasifs-skateboard-pour-rebords,/fr/dissuasifs-skateboard-pour-rebords,200,True
+/handrail-skate-stoppers,308,/skateboard-deterrents-for-handrails,/skateboard-deterrents-for-handrails,200,True
+/fr/bloque-skate-main-courante,308,/fr/dissuasifs-skateboard-pour-mains-courantes,/fr/dissuasifs-skateboard-pour-mains-courantes,200,True
+/bench-skate-stoppers,308,/skateboard-deterrents-for-benches,/skateboard-deterrents-for-benches,200,True
+/fr/bloque-skate-banc,308,/fr/dissuasifs-skateboard-pour-bancs,/fr/dissuasifs-skateboard-pour-bancs,200,True
+/concrete-set-skate-deterrents,308,/skateboard-deterrents-for-concrete,/skateboard-deterrents-for-concrete,200,True
+/fr/dissuasifs-ancres-beton,404,,/fr/dissuasifs-skateboard-pour-beton,200,False
+/linear-edge-deterrent-strips,308,/skateboard-deterrents-for-sidewalks,/skateboard-deterrents-for-sidewalks,200,True
+/fr/bandes-dissuasives-lineaires,308,/fr/dissuasifs-skateboard-pour-trottoirs,/fr/dissuasifs-skateboard-pour-trottoirs,200,True
