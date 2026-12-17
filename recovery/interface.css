@@ -1,0 +1,119 @@
+/* Complements the archived stylesheet. Keep the navigation usable at high zoom. */
+html { scroll-padding-top: 76px; }
+header.scrolled:not(.menu-open) {
+  background: color-mix(in srgb, var(--bg-dark) 95%, transparent);
+  backdrop-filter: blur(12px);
+}
+
+header nav button[aria-expanded] + [role="menu"] {
+  max-height: calc(100dvh - 80px);
+  overflow-y: auto;
+  visibility: hidden;
+  opacity: 0;
+}
+header nav button[aria-expanded="true"] + [role="menu"] {
+  visibility: visible;
+  opacity: 1;
+  translate: -50% 0;
+}
+header nav button[aria-expanded="true"] svg { rotate: 180deg; }
+header nav button[aria-expanded="false"] svg { rotate: 0deg; }
+header :focus-visible, #mobile-contact a:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+header button { cursor: pointer; }
+
+/* Keep both languages on one line at tablet and small laptop widths. */
+@media (64rem <= width < 90rem) {
+  header nav { gap: 1rem; }
+  header .btn { padding-inline: 1rem; }
+}
+@media (64rem <= width < 85rem) {
+  header a[href^="tel:"] { display: none; }
+}
+@media (64rem <= width < 72rem) {
+  header > div { padding-inline: 16px; }
+  header > div > div, header nav { gap: 12px; }
+  header nav > div > a { font-size: 11.5px; letter-spacing: .02em; }
+  header .btn { font-size: 12px; padding-inline: 12px; }
+}
+
+.mobile-menu-open { overflow: hidden; }
+header.menu-open button[aria-controls="mobile-menu"] svg { visibility: hidden; }
+header.menu-open button[aria-controls="mobile-menu"] {
+  position: relative;
+}
+header.menu-open button[aria-controls="mobile-menu"]::after {
+  content: "×";
+  position: absolute;
+  inset: 0;
+  font-size: 30px;
+  line-height: 40px;
+}
+#mobile-menu {
+  position: absolute;
+  inset: 100% 0 auto;
+  height: calc(100vh - 72px);
+  height: calc(100dvh - 72px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--bg-dark);
+  border-top: 1px solid var(--border-faint);
+  padding: 16px 20px calc(16px + env(safe-area-inset-bottom));
+}
+#mobile-menu a:not(.btn) {
+  display: block;
+  padding-block: 12px;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: .025em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 85%);
+}
+#mobile-menu a.language { font-size: 12px; color: rgb(255 255 255 / 70%); }
+#mobile-menu .btn { width: 100%; margin-top: 12px; }
+#mobile-contact { display: none; }
+@media (max-width: 47.999rem) {
+  html { scroll-padding-bottom: 92px; }
+  html:not(.mobile-menu-open) #mobile-contact:not([hidden]) {
+    display: flex;
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 40;
+    gap: 12px;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    background: var(--bg-dark);
+    border-top: 1px solid rgb(255 255 255 / 10%);
+  }
+  #mobile-contact a {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 20px;
+    background: rgb(255 255 255 / 10%);
+  }
+  #mobile-contact .quote { background: var(--accent); }
+  body:has(#mobile-contact:not([hidden])) footer::after {
+    content: "";
+    display: block;
+    height: calc(90px + env(safe-area-inset-bottom));
+  }
+}
+
+main li > button[aria-expanded] { cursor: pointer; }
+main li > button[aria-expanded="true"] span { transform: rotate(45deg) !important; }
+main li > button[aria-expanded="false"] span { transform: none !important; }
+@media (max-width: 639px) {
+  article.prose table { display: block; max-width: 100%; overflow-x: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

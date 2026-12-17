@@ -73,6 +73,20 @@ def verify_rechecks():
         check(sorted(names) == sorted(z.namelist()), 'repeat ZIP members')
     check(modes == {'identical': 3627, 'Next.js stream only': 2, 'Next.js stream and empty markers': 26},
           'live comparison totals')
+    with (ROOT / 'recovery/third-read.csv').open(encoding='utf-8', newline='') as f:
+        final = list(csv.DictReader(f))
+    check(len(final) == len(later), 'third read count')
+    for first, second, third in zip(RECORDS, later, final):
+        same = first['sha256'] == second['sha256']
+        check(all(second[k] == third[k] for k in ('url', 'status', 'sha256')) and
+              datetime.fromisoformat(third['checked_utc']) > datetime.fromisoformat(second['checked_utc'])
+              and third['matches_saved_body'] == ('first and second' if same else 'second')
+              and third['differences_from_first'] == ('' if same else 'body'), third['url'])
+    gallery = ROOT / 'recovery/reference'
+    capture = json.loads((gallery / 'measurements.json').read_text(encoding='utf-8'))
+    photos = {r['file']: r['sha256'] for r in capture['captures']}
+    check(len(photos) == 100 and all(sha((gallery / name).read_bytes()) == digest
+                                    for name, digest in photos.items()), 'design screenshots')
 
 
 def verify_capture():
@@ -277,7 +291,7 @@ if __name__ == '__main__':
             check(sha(path.read_bytes()) == digest, name)
             files[name] = digest
         check(set(files) == {p.relative_to(ROOT).as_posix()
-                             for folder in ['site', 'archive', 'docs', 'tools']
+                             for folder in ['site', 'archive', 'docs', 'tools', 'recovery']
                              for p in (ROOT / folder).rglob('*')
                              if p.is_file() and '__pycache__' not in p.parts and p.name != '.DS_Store'}
               | {'README.md', '.gitignore', '.gitattributes'}, 'file checksum list')

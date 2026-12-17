@@ -1,5 +1,9 @@
 # Recovering SkateStopper.ca
 
+## Start when the previous build is unavailable
+
+The [standalone reconstruction](../recovery/README.md) uses the files in this archive. It works without access to the old deployment or its editable source. Use the recovered form contract to implement delivery separately. Keep any available private exports out of the public repository.
+
 ## Before retiring hosting
 
 **Keep a separate private backup of the application and its data.** This public archive contains the responses sent to visitors, including compiled browser code. A working production replacement also needs the following material.

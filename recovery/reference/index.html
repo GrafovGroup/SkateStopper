@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; font-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Visual reference · SkateStopper.ca</title>
+<style>
+@font-face{font-family:Inter;font-weight:300 800;src:url(../../site/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Oswald;font-weight:500 700;src:url(../../site/_next/static/media/6ad1cda2f16975ee-s.p.0t8o_f0a-dk8w.woff2) format('woff2');font-display:swap}
+:root{--red:#c8102e;--ink:#0a0b0d;--muted:#5a5a5c;--line:#d6d6d8;font:15px/1.5 Inter,system-ui,sans-serif;color:var(--ink);background:#f5f5f6}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}body:has(dialog[open]){overflow:hidden}
+header{background:var(--ink);color:white}
+.wrap{width:min(1440px,92%);margin:auto}
+.bar,.mark,.tools,.actions,.summary,.title,.legend,.zoom,.switch,.dialogBar{display:flex;align-items:center}
+.bar,.summary,.title,.tools,.dialogBar{justify-content:space-between}
+.bar{height:72px;border-bottom:1px solid #353638}
+.mark,h1{font:700 20px/1.05 Oswald,Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase}
+.mark{gap:12px}.mark b{color:var(--red)}.mark small{display:block;font:500 8.5px/1.2 Inter,system-ui,sans-serif;color:#aaa;letter-spacing:.22em;margin-top:4px}
+a{color:inherit;text-underline-offset:4px}a:hover{color:var(--red)}header a{font-size:13px;color:#eee}header a:hover,.dialogBar a:hover{color:#ff697e}
+.summary{gap:18px;padding:30px 0 38px;align-items:end}
+h1{font-size:clamp(36px,4.6vw,64px)}
+.date{font-size:12px;font-weight:600;letter-spacing:.14em;color:#f7f7f8;text-transform:uppercase;display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.date::before{display:block;content:"";width:32px;height:2px;background:var(--red)}
+.summary p{color:#ceced0;font-size:14px;line-height:1.7}
+.tools{gap:16px 28px;padding:22px 0;flex-wrap:wrap}
+.actions{gap:12px;flex-wrap:wrap}
+.switch{background:white;border:1px solid var(--line);padding:3px;border-radius:6px;gap:4px}
+button,select,input{font:inherit;color:inherit;background:white;border:1px solid var(--line);border-radius:5px;font-size:14px;height:44px;padding:0 14px}
+button,select{cursor:pointer}select{min-width:140px}
+button{font-weight:600}.switch button{background:none;border:0;height:36px}
+.switch [aria-pressed=true]{background:var(--ink);color:white;border-radius:3px}
+button:hover{color:var(--red)}:focus-visible{outline:3px solid #e11c36;outline-offset:3px}
+input{width:300px}output{font-variant-numeric:tabular-nums;font-size:14px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:36px}
+article{background:white;border-radius:6px;border:1px solid #dddde1;padding:20px;min-width:0}
+.title{gap:12px}h2{font-size:clamp(17px,1.6vw,22px);line-height:1.2;letter-spacing:-.025em}
+.title span{color:var(--red);font-size:11px;letter-spacing:.11em;font-weight:700;text-transform:uppercase;white-space:nowrap}
+.path{display:block;color:var(--muted);font:13px/1.55 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;margin:7px 0 16px}
+.shots{display:grid;grid-template-columns:minmax(0,1.44fr) minmax(0,.4621fr);align-items:start;gap:12px}
+figure{margin:0;min-width:0}.thumb{border:1px solid #dfdfe3;border-radius:3px;cursor:zoom-in;display:block;overflow:hidden;position:relative;aspect-ratio:1.44;background:#efefef}
+figure+figure .thumb{aspect-ratio:390/844}.thumb:hover{outline:2px solid var(--red);outline-offset:2px}
+.thumb img{display:block;object-fit:cover;width:100%;height:100%;object-position:top}
+figcaption{font-size:12px;font-weight:500;color:var(--muted);padding-top:8px;display:flex;justify-content:space-between;align-items:center;gap:2px;flex-wrap:wrap}figcaption span{color:#707072;font-variant-numeric:tabular-nums}
+footer{border-top:1px solid var(--line);padding:20px 0 38px;color:var(--muted);font-size:13px}
+dialog{width:100vw;height:100dvh;max-width:100%;max-height:100%;border:0;padding:0;background:#292a2c;color:white;margin:0}
+dialog[open]{display:flex;flex-direction:column}.dialogBar{padding:14px 24px;border-bottom:1px solid #4b4b4d;background:var(--ink);flex-wrap:wrap;gap:10px}
+#fileInfo{font-size:13px;color:#ccc}#fileName{font-weight:600}
+.zoom{overflow:auto;display:block;flex:1;min-height:0}
+.zoom img{display:block;max-width:100%;max-height:none;margin:auto}
+.zoom.native img{max-width:none}
+.dialogBar .actions a{font-size:13px}.dialogBar button{height:36px;font-size:13px;background:#26272a;border-color:#48494b}
+.dialogBar button:hover{color:#ffe5e8;border-color:#eee}
+#close{background:var(--red);color:white;border-color:var(--red)}
+#noResults{padding:40px 0 72px}
+@media(max-width:1180px){figcaption{align-items:start;flex-direction:column}}
+@media(max-width:970px){.summary{align-items:start;flex-direction:column}.summary br{display:none}.grid{gap:16px}article{padding:16px}.tools{gap:12px}input{width:228px}}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.tools,.actions{gap:10px}.tools .actions{width:100%}.summary br{display:none}.tools input{width:100%;order:3}.tools select{flex:1}.summary{padding:24px 0;gap:12px}.summary p{font-size:13px}.dialogBar{padding:10px;gap:8px}.dialogBar button{padding:0 9px}.dialogBar .actions{gap:8px}.dialogBar .actions a{font-size:12px}.dialogBar .actions{width:100%;justify-content:space-between}.date{font-size:11px}.bar a{font-size:12px}.mark{font-size:18px;gap:8px}.mark small{font-size:7px}.mark svg{width:29px;height:29px}.switch button,.tools select{padding-inline:10px}.tools select{min-width:100px}.tools{padding:16px 0}.tools input{font-size:16px}}
+@media(max-width:390px){.wrap{width:93%}article{padding:12px}.shots{gap:8px}figcaption{font-size:11px}.dialogBar button{font-size:12px}.title span{font-size:10px}.tools select{font-size:13px}figcaption span{font-size:10px;white-space:nowrap;letter-spacing:-.025em}.switch button{font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="bar">
+<div class="mark"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><g stroke-width="6" stroke-linecap="square"><path d="M6 6L30 30" stroke="white"/><path d="M30 6L6 30" stroke="#c8102e"/></g></svg><div>Skate<b>Stopper</b>.ca<small>Skate deterrent solutions</small></div></div>
+<a href="README.md">Design notes ↗</a>
+</div>
+<div class="summary"><div><div class="date">16 December 2026</div><h1>Visual reference</h1></div>
+<p>100 screenshots from the offline archive.<br> Open any image to inspect its full layout.</p></div>
+</div>
+</header>
+<main class="wrap">
+<div class="tools">
+<div class="actions">
+<div class="switch" role="group" aria-label="Screenshot language"><button type="button" id="en" aria-pressed="true">English</button><button type="button" id="fr" lang="fr" aria-pressed="false">Français</button></div>
+<select aria-label="View type" id="type"><option value="all">All views</option><option value="page">Full pages</option><option value="state">Interactions</option></select>
+<input id="search" type="search" placeholder="Find a page or path" aria-label="Find a page or path">
+</div>
+<output id="count" aria-live="polite"></output>
+</div>
+<noscript><a href="images/">Open the screenshot folder</a> or enable JavaScript to browse the gallery.</noscript>
+<div id="grid" class="grid"></div>
+<p hidden id="noResults">No matches. Try a different search or choose all views.</p>
+</main>
+<footer class="wrap">Captured at 1,440 × 1,000 and 390 × 844. The French error route displays English copy in the archive. <a href="measurements.json">Layout measurements ↗</a></footer>
+<dialog id="viewer" aria-labelledby="fileName">
+<div class="dialogBar">
+<div><div id="fileName"></div><div id="fileInfo"></div></div>
+<div class="actions"><button type="button" id="device">Mobile</button><button type="button" id="size">Actual size</button><a id="direct" target="_blank" rel="noopener">Image ↗</a><button type="button" id="close">Close</button></div>
+</div>
+<div class="zoom" tabindex="0" id="scroll"><img id="full" alt=""></div>
+</dialog>
+<script>
+'use strict';
+const data = [{"label":"Home","type":"page","en":{"path":"/","title":"Skate Stoppers Engineered for Canada","desktop":["home-en-desktop.webp",1440,4137],"mobile":["home-en-mobile.webp",390,6638]},"fr":{"path":"/fr","title":"Bloque-skate conçus pour le Canada","desktop":["home-fr-desktop.webp",1440,4413],"mobile":["home-fr-mobile.webp",390,6804]}},{"label":"Product directory","type":"page","en":{"path":"/products","title":"Skate Stoppers & Anti-Skate Hardware | Skatestopper.ca","desktop":["products-en-desktop.webp",1440,1887],"mobile":["products-en-mobile.webp",390,3102]},"fr":{"path":"/fr/produits","title":"Bloque-skate et matériel anti-planche | Skatestopper.ca","desktop":["products-fr-desktop.webp",1440,1887],"mobile":["products-fr-mobile.webp",390,3106]}},{"label":"Product page","type":"page","en":{"path":"/skate-stoppers","title":"Skate Stoppers | Skatestopper.ca","desktop":["product-en-desktop.webp",1440,7043],"mobile":["product-en-mobile.webp",390,10918]},"fr":{"path":"/fr/bloque-skate","title":"Bloque-skate | Skatestopper.ca","desktop":["product-fr-desktop.webp",1440,6530],"mobile":["product-fr-mobile.webp",390,10371]}},{"label":"Industry directory","type":"page","en":{"path":"/industries","title":"Industries — Skate Stopper Applications | Skatestopper.ca","desktop":["industries-en-desktop.webp",1440,3040],"mobile":["industries-en-mobile.webp",390,5406]},"fr":{"path":"/fr/secteurs","title":"Secteurs — Applications de bloque-skate | Skatestopper.ca","desktop":["industries-fr-desktop.webp",1440,3107],"mobile":["industries-fr-mobile.webp",390,5473]}},{"label":"Industry page","type":"page","en":{"path":"/municipalities-parks","title":"Skate Stoppers for Municipalities & Parks | Skatestopper.ca","desktop":["industry-en-desktop.webp",1440,6157],"mobile":["industry-en-mobile.webp",390,9264]},"fr":{"path":"/fr/municipalites-parcs","title":"Bloque-skate pour Municipalités et parcs | Skatestopper.ca","desktop":["industry-fr-desktop.webp",1440,5489],"mobile":["industry-fr-mobile.webp",390,8443]}},{"label":"City directory","type":"page","en":{"path":"/cities","title":"Skate Stoppers — Canada Coverage Map | Skatestopper.ca","desktop":["cities-en-desktop.webp",1440,11035],"mobile":["cities-en-mobile.webp",390,12039]},"fr":{"path":"/fr/villes","title":"Bloque-skate — Carte de couverture Canada | Skatestopper.ca","desktop":["cities-fr-desktop.webp",1440,11076],"mobile":["cities-fr-mobile.webp",390,12075]}},{"label":"Province","type":"page","en":{"path":"/ontario","title":"Skate Stoppers in Ontario | Skatestopper.ca","desktop":["region-en-desktop.webp",1440,4123],"mobile":["region-en-mobile.webp",390,5453]},"fr":{"path":"/fr/ontario","title":"Bloque-skate en Ontario | Skatestopper.ca","desktop":["region-fr-desktop.webp",1440,4123],"mobile":["region-fr-mobile.webp",390,5453]}},{"label":"Territory with no cities","type":"page","en":{"path":"/nunavut","title":"Skate Stoppers in Nunavut | Skatestopper.ca","desktop":["territory-en-desktop.webp",1440,1899],"mobile":["territory-en-mobile.webp",390,2638]},"fr":{"path":"/fr/nunavut","title":"Bloque-skate en Nunavut | Skatestopper.ca","desktop":["territory-fr-desktop.webp",1440,1899],"mobile":["territory-fr-mobile.webp",390,2637]}},{"label":"City page","type":"page","en":{"path":"/montreal","title":"Skate Stoppers in Montréal, QC | Skatestopper.ca","desktop":["city-en-desktop.webp",1440,4792],"mobile":["city-en-mobile.webp",390,7627]},"fr":{"path":"/fr/montreal","title":"Bloque-skate à Montréal, QC | Skatestopper.ca","desktop":["city-fr-desktop.webp",1440,4720],"mobile":["city-fr-mobile.webp",390,7490]}},{"label":"Local product","type":"page","en":{"path":"/toronto/skate-stoppers","title":"Skate Stoppers in Toronto, ON | Skatestopper.ca","desktop":["local-product-en-desktop.webp",1440,6032],"mobile":["local-product-en-mobile.webp",390,9313]},"fr":{"path":"/fr/toronto/bloque-skate","title":"Bloque-skate à Toronto, ON | Skatestopper.ca","desktop":["local-product-fr-desktop.webp",1440,5488],"mobile":["local-product-fr-mobile.webp",390,8388]}},{"label":"Local industry","type":"page","en":{"path":"/vancouver/transit-authorities","title":"Transit Authorities in Vancouver | Skatestopper.ca","desktop":["local-industry-en-desktop.webp",1440,6147],"mobile":["local-industry-en-mobile.webp",390,9314]},"fr":{"path":"/fr/vancouver/autorites-transport","title":"Autorités de transport à Vancouver | Skatestopper.ca","desktop":["local-industry-fr-desktop.webp",1440,6084],"mobile":["local-industry-fr-mobile.webp",390,9206]}},{"label":"Specialty guide","type":"page","en":{"path":"/anti-skateboard-devices","title":"Anti-Skateboarding Devices Canada | Skatestopper.ca","desktop":["guide-en-desktop.webp",1440,3500],"mobile":["guide-en-mobile.webp",390,5550]},"fr":{"path":"/fr/dispositifs-anti-planche","title":"Dispositifs anti-planche à roulettes Canada | Skatestopper.ca","desktop":["guide-fr-desktop.webp",1440,3570],"mobile":["guide-fr-mobile.webp",390,5941]}},{"label":"Article directory","type":"page","en":{"path":"/blog","title":"Skate Stopper Guides — Specs & Climate | Skatestopper.ca","desktop":["blog-en-desktop.webp",1440,2588],"mobile":["blog-en-mobile.webp",390,4260]},"fr":{"path":"/fr/blogue","title":"Guides bloque-skate — climat & spécif | Skatestopper.ca","desktop":["blog-fr-desktop.webp",1440,2681],"mobile":["blog-fr-mobile.webp",390,4358]}},{"label":"Article with a wide table","type":"page","en":{"path":"/blog/specifying-skate-stoppers-canadian-winter","title":"Skate Stoppers for Canadian Winters | Skatestopper.ca","desktop":["article-en-desktop.webp",1440,7636],"mobile":["article-en-mobile.webp",390,12173]},"fr":{"path":"/fr/blogue/specifier-bloque-skate-hiver-canadien","title":"Bloque-skate pour les hivers canadiens | Skatestopper.ca","desktop":["article-fr-desktop.webp",1440,6272],"mobile":["article-fr-mobile.webp",390,9732]}},{"label":"About","type":"page","en":{"path":"/about","title":"About Us — Canadian Skate-Stopper Hardware | Skatestopper.ca","desktop":["about-en-desktop.webp",1440,4884],"mobile":["about-en-mobile.webp",390,8697]},"fr":{"path":"/fr/a-propos","title":"À propos — Matériel anti-skate canadien | Skatestopper.ca","desktop":["about-fr-desktop.webp",1440,4820],"mobile":["about-fr-mobile.webp",390,8754]}},{"label":"Frequently asked questions","type":"page","en":{"path":"/faq","title":"Skate Stopper FAQ — Materials, Pricing | Skatestopper.ca","desktop":["faq-en-desktop.webp",1440,4251],"mobile":["faq-en-mobile.webp",390,6158]},"fr":{"path":"/fr/faq","title":"FAQ Bloque-skate — Matériaux & prix | Skatestopper.ca","desktop":["faq-fr-desktop.webp",1440,4394],"mobile":["faq-fr-mobile.webp",390,6366]}},{"label":"Quote request","type":"page","en":{"path":"/contact","title":"Contact | Skatestopper.ca","desktop":["contact-en-desktop.webp",1440,2133],"mobile":["contact-en-mobile.webp",390,3469]},"fr":{"path":"/fr/nous-joindre","title":"Nous joindre | Skatestopper.ca","desktop":["contact-fr-desktop.webp",1440,2133],"mobile":["contact-fr-mobile.webp",390,3547]}},{"label":"Privacy policy","type":"page","en":{"path":"/privacy","title":"Privacy Policy | Skatestopper.ca","desktop":["privacy-en-desktop.webp",1440,2835],"mobile":["privacy-en-mobile.webp",390,4066]},"fr":{"path":"/fr/confidentialite","title":"Politique de Confidentialité | Skatestopper.ca","desktop":["privacy-fr-desktop.webp",1440,2957],"mobile":["privacy-fr-mobile.webp",390,4560]}},{"label":"Terms of use","type":"page","en":{"path":"/terms","title":"Terms of Service | Skatestopper.ca","desktop":["terms-en-desktop.webp",1440,3170],"mobile":["terms-en-mobile.webp",390,4764]},"fr":{"path":"/fr/conditions","title":"Conditions d'Utilisation | Skatestopper.ca","desktop":["terms-fr-desktop.webp",1440,3294],"mobile":["terms-fr-mobile.webp",390,5076]}},{"label":"404 error page","type":"page","en":{"path":"/quote","title":"Skatestopper.ca | Skate Stoppers Engineered for Canada","desktop":["error-en-desktop.webp",1440,1649],"mobile":["error-en-mobile.webp",390,2353]},"fr":{"path":"/fr/quote","title":"Skatestopper.ca | Skatestopper.ca","desktop":["error-fr-desktop.webp",1440,1000],"mobile":["error-fr-mobile.webp",390,844]}},{"label":"Open navigation","type":"state","en":{"path":"/","title":"Skate Stoppers Engineered for Canada","desktop":["menu-en-desktop.webp",1440,1000],"mobile":["menu-en-mobile.webp",390,844]},"fr":{"path":"/fr","title":"Bloque-skate conçus pour le Canada","desktop":["menu-fr-desktop.webp",1440,1000],"mobile":["menu-fr-mobile.webp",390,844]}},{"label":"Selected surface","type":"state","en":{"path":"/","title":"Skate Stoppers Engineered for Canada","desktop":["picker-en-desktop.webp",1440,1000],"mobile":["picker-en-mobile.webp",390,844]},"fr":{"path":"/fr","title":"Bloque-skate conçus pour le Canada","desktop":["picker-fr-desktop.webp",1440,1000],"mobile":["picker-fr-mobile.webp",390,844]}},{"label":"Preselected product","type":"state","en":{"path":"/contact?service=skateboard-deterrents-for-handrails","title":"Contact | Skatestopper.ca","desktop":["preset-en-desktop.webp",1440,1000],"mobile":["preset-en-mobile.webp",390,844]},"fr":{"path":"/fr/nous-joindre?service=dissuasifs-skateboard-pour-mains-courantes","title":"Nous joindre | Skatestopper.ca","desktop":["preset-fr-desktop.webp",1440,1000],"mobile":["preset-fr-mobile.webp",390,844]}},{"label":"Expanded answer","type":"state","en":{"path":"/faq","title":"Skate Stopper FAQ — Materials, Pricing | Skatestopper.ca","desktop":["expanded-en-desktop.webp",1440,1000],"mobile":["expanded-en-mobile.webp",390,844]},"fr":{"path":"/fr/faq","title":"FAQ Bloque-skate — Matériaux & prix | Skatestopper.ca","desktop":["expanded-fr-desktop.webp",1440,1000],"mobile":["expanded-fr-mobile.webp",390,844]}},{"label":"Required field errors","type":"state","en":{"path":"/contact","title":"Contact | Skatestopper.ca","desktop":["validation-en-desktop.webp",1440,1000],"mobile":["validation-en-mobile.webp",390,844]},"fr":{"path":"/fr/nous-joindre","title":"Nous joindre | Skatestopper.ca","desktop":["validation-fr-desktop.webp",1440,1000],"mobile":["validation-fr-mobile.webp",390,844]}}];
+const id = key=>document.getElementById(key);
+const format = n=>n.toLocaleString('en-CA');
+const normalize = t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const dimensions = shot=>format(shot[1])+'×'+format(shot[2]);
+const element=(tag,parent,text,cls)=>{
+ const item=document.createElement(tag);
+ if(text)item.textContent=text;
+ if(cls)item.className=cls;
+ parent.append(item);return item;
+};
+let lang='en',active,phone=false;
+const observer='IntersectionObserver' in window?new IntersectionObserver(events=>{
+ for(const e of events){
+   if(e.isIntersecting) e.target.src=e.target.dataset.src;
+   else e.target.removeAttribute('src');
+ }
+},{rootMargin:'550px 0px'}):null;
+function draw(){
+ const grid=id('grid');if(observer)observer.disconnect();
+ grid.replaceChildren();
+ for(const key of ['en','fr']) id(key).setAttribute('aria-pressed',lang===key);
+ const words=normalize(id('search').value).trim().split(/\s+/);
+ const shown=data.filter(r=>(id('type').value==='all'||r.type===id('type').value)&&words.every(w=>normalize([r.label,r.en.path,r.fr.path,r.en.title,r.fr.title].join(' ')).includes(w)));
+ id('noResults').hidden=shown.length!==0;
+ id('count').textContent=shown.length+' of '+data.length+' views';
+ for(const row of shown){
+  const info=row[lang];
+  const card=element('article',grid);
+  const title=element('div',card,'','title');
+  element('h2',title,row.label);
+  element('span',title,row.type==='page'?'Full page':'Interaction');
+  element('div',card,info.path,'path');
+  const strip=element('div',card,'','shots');
+  for(const mobile of [false,true]){
+    const shot=mobile?info.mobile:info.desktop,device=mobile?'Mobile':'Desktop';
+    const figure=element('figure',strip);
+    const link=element('a',figure,'','thumb');
+    link.href='images/'+shot[0];
+    link.setAttribute('aria-label','View '+device.toLowerCase()+' screenshot of '+info.path);
+    const img=element('img',link);
+    img.alt='';img.dataset.src=link.href;
+    if(observer)observer.observe(img);else img.src=link.href;
+    link.onclick=ev=>{
+      if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey||!id('viewer').showModal)return;
+      ev.preventDefault();active=row;phone=mobile;
+      id('viewer').showModal();openShot();
+    };
+    const cap=element('figcaption',figure,device);
+    element('span',cap,dimensions(shot));
+  }
+ }
+}
+function openShot(){
+ const info=active[lang],shot=phone?info.mobile:info.desktop;
+ id('fileName').textContent=active.label+' · '+(phone?'Mobile':'Desktop');
+ id('fileInfo').textContent=(lang==='en'?'EN':'FR')+' · '+dimensions(shot);
+ id('device').textContent=phone?'Desktop':'Mobile';
+ id('direct').href=id('full').src='images/'+shot[0];
+ id('full').alt=info.path+' at '+dimensions(shot);
+ id('scroll').classList.remove('native');id('size').textContent='Actual size';
+ id('scroll').scrollTo(0,0);
+}
+id('close').onclick=()=>id('viewer').close();
+id('device').onclick=()=>{phone=!phone;openShot()};
+id('size').onclick=()=>{id('size').textContent=id('scroll').classList.toggle('native')?'Fit width':'Actual size'};
+id('viewer').onclose=()=>id('full').removeAttribute('src');
+for(const l of ['en','fr'])id(l).onclick=()=>{lang=l;draw()};
+id('search').oninput=draw;id('type').onchange=draw;
+draw();
+</script>
+</body>
+</html>

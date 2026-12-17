@@ -6,6 +6,10 @@ Captured December 16, 2026 in Toronto. This archive preserves **2,720 public pag
 
 **For a rebuild, start with the [721 proposed English and French pairs](docs/language-pairs.csv).** Every saved page path appears once as a primary or secondary address. The sitemap lists 190 paths. Another 2,496 local product and industry paths specify `noindex, follow`. The remaining 34 include regional pages and alternate URL spellings. The [audit](docs/SEO-AEO.md) explains which addresses refer to the same content.
 
+## Rebuild without the old server
+
+The [reconstruction kit](recovery/README.md) creates an independent editable frontend for all 2,720 paths. It includes [100 desktop and mobile screenshots](recovery/reference/index.html), [layout measurements](recovery/reference/README.md), shared bilingual HTML templates and [documented quote behaviour](recovery/FORMS.md). The recovery drill matched all 3,655 responses on a third live read and tested the independent site in Chrome. Quote delivery and private data still require separate recovery or replacement.
+
 ## Browse the saved site
 
 Extract the ZIP or clone this repository. In the folder containing this README, run the following commands with Python 3.9 or later. No additional packages are required.

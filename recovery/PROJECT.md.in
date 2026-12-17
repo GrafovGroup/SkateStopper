@@ -1,0 +1,36 @@
+# SkateStopper.ca editable frontend
+
+This project can run on a computer with Python 3.9 or later, without the original site, Next.js, a build service or an internet connection. To preview it, open a terminal in the folder containing this README and run the command below.
+
+```sh
+python3 project.py
+```
+
+Open the [English homepage](http://127.0.0.1:8790/), [French homepage](http://127.0.0.1:8790/fr) or [French quote example](http://127.0.0.1:8790/fr/nous-joindre?service=bloque-skate). Use Ctrl+C to stop. The server listens only on this computer. Use `python3 project.py --port 8791` to change the port.
+
+## Change a page
+
+Edit files in a working copy. For [Toronto skate stoppers](http://127.0.0.1:8790/toronto/skate-stoppers), change [the content](pages/toronto/skate-stoppers/content.html), [search metadata](pages/toronto/skate-stoppers/head.html) or [structured data](pages/toronto/skate-stoppers/structured.json). Refresh the page. The homepage uses those same three filenames directly inside [pages](pages/).
+
+- [routes.json](routes.json) lists every route. Each record identifies the header language, translation link and page body. If a folder has no content.html, its body is shared with the path in the `body` field. To edit only that alias, copy its primary content.html into the alias folder and point its `body` back to its own path.
+- [templates](templates/) holds the page shell, header and footer in each language. Keep the double-brace insertion points intact. Edit the header or footer once per language. The English and French links in the templates use the per-page switch target.
+- [assets/images](assets/images/) holds the web originals. [assets/resized](assets/resized/) contains the 609 requested responsive copies. When replacing an image, update the relevant size variants, alt text, preload hints and social tags too.
+- [assets/recovered](assets/recovered/) contains the local styles, fonts and readable interaction scripts. Use [overrides.css](assets/recovered/overrides.css) for style edits. The compiled CSS has a fixed set of classes. Adding new utility class names does not generate new CSS.
+- [redirects.json](redirects.json) records the 11 working legacy product redirects. The preview also removes trailing slashes and preserves query selections. The archive's URL map has all observations, including paths that already returned 404.
+- Restart the server after adding new routes, assets or redirects. Ordinary edits to existing files appear on refresh. Each route has separate metadata and JSON-LD, including routes that share a body. Update these alongside any copy changes.
+
+## Export static files
+
+Use a new, empty destination. This writes standalone HTML, styles, images, JavaScript, fonts and discovery files. No application framework is required.
+
+```sh
+python3 project.py --export ../SkateStopper-static
+```
+
+**Keep the output private while testing.** Search metadata and crawler files reflect the capture and refer to the original domain. The local preview adds a noindex HTTP header. A separate web host must supply its own staging protections. Configure clean paths, the 11 recorded redirects and localized 404 handling separately on that host.
+
+## What still needs implementation
+
+This frontend reconstructs public output from the December 16, 2026 capture. The quote controls validate input and display an offline notice. They do not save, send or track anything. See [form and analytics behaviour](FORMS.md). To go live, implement and test the receiving service, delivery, storage, spam protection and consent choices, then review the local-only policies in the page shells and server. Verify the phone, inbox, prices and business claims before publishing.
+
+The translation controls use the proposed English/French pairs. The shared interface handles narrow tables, menus and FAQ panels, removes a duplicated main-content ID and provides localized error pages. The saved archive remains the reference for exact original markup, URLs, script behaviour and indexing settings.
