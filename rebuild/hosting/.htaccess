@@ -1,0 +1,63 @@
+# Install in the document root dedicated to SkateStopper.ca.
+Options -Indexes -MultiViews
+# /fr.html and /fr/ coexist. Avoid the directory redirect on clean page paths.
+DirectorySlash Off
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddType image/webp .webp
+AddType image/avif .avif
+AddType font/woff2 .woff2
+AddType application/manifest+json .webmanifest
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formspree.io/f/mkjbpdej; form-action https://formspree.io/f/mkjbpdej; frame-ancestors 'none'; object-src 'none'; base-uri 'none'"
+</IfModule>
+
+RewriteEngine On
+
+# Allow certificate challenges on HTTP for both hostnames.
+RewriteRule ^\.well-known/(?:acme-challenge|pki-validation)/[A-Za-z0-9_.-]+$ - [L]
+RewriteRule (^|/)\. - [R=404,L]
+
+# ErrorDocument makes an internal request for the localized page.
+RewriteCond %{ENV:REDIRECT_STATUS} ^404$
+RewriteRule ^(?:fr/)?404\.html$ - [END]
+RewriteRule ^(?:fr/)?404(?:\.html)?/?$ - [R=404,L]
+
+# Formspree receives quote requests directly. This origin is read-only.
+RewriteCond %{REQUEST_METHOD} !^(GET|HEAD)$
+RewriteRule ^ - [R=405,L]
+RewriteRule ^api(?:/|$)|\.php(?:/|$) - [R=404,L,NC]
+
+# Historical product URLs including the former French concrete-page 404.
+RewriteRule ^pyramid-skate-stoppers/?$ https://skatestopper.ca/skate-stoppers [R=308,L]
+RewriteRule ^fr/bloque-skate-pyramide/?$ https://skatestopper.ca/fr/bloque-skate [R=308,L]
+RewriteRule ^round-top-ledge-stoppers/?$ https://skatestopper.ca/skateboard-deterrents-for-ledges [R=308,L]
+RewriteRule ^fr/bloque-rebord-dome/?$ https://skatestopper.ca/fr/dissuasifs-skateboard-pour-rebords [R=308,L]
+RewriteRule ^handrail-skate-stoppers/?$ https://skatestopper.ca/skateboard-deterrents-for-handrails [R=308,L]
+RewriteRule ^fr/bloque-skate-main-courante/?$ https://skatestopper.ca/fr/dissuasifs-skateboard-pour-mains-courantes [R=308,L]
+RewriteRule ^bench-skate-stoppers/?$ https://skatestopper.ca/skateboard-deterrents-for-benches [R=308,L]
+RewriteRule ^fr/bloque-skate-banc/?$ https://skatestopper.ca/fr/dissuasifs-skateboard-pour-bancs [R=308,L]
+RewriteRule ^concrete-set-skate-deterrents/?$ https://skatestopper.ca/skateboard-deterrents-for-concrete [R=308,L]
+RewriteRule ^fr/dissuasifs-ancres-beton/?$ https://skatestopper.ca/fr/dissuasifs-skateboard-pour-beton [R=308,L]
+RewriteRule ^linear-edge-deterrent-strips/?$ https://skatestopper.ca/skateboard-deterrents-for-sidewalks [R=308,L]
+RewriteRule ^fr/bandes-dissuasives-lineaires/?$ https://skatestopper.ca/fr/dissuasifs-skateboard-pour-trottoirs [R=308,L]
+
+# Clean URLs without a trailing slash. Apache carries the original query through.
+RewriteRule ^index(?:\.html|/)?$ https://skatestopper.ca/ [R=308,L]
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)*)(?:/+|\.html)$ https://skatestopper.ca/$1 [R=308,L]
+
+# Fixed origin prevents redirects to a caller-provided Host. Consolidate www and HTTP.
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^skatestopper\.ca$ [NC]
+RewriteRule ^([A-Za-z0-9_./~-]*)$ https://skatestopper.ca/$1 [R=301,L]
+
+# /fr and /toronto must win over mod_dir's physical directory handling.
+RewriteRule ^$ index.html [END]
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)*)$ $1.html [END]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ - [R=404,L]

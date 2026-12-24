@@ -1,0 +1,48 @@
+<!doctype html><html lang="en-CA"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SkateStopper.ca design review</title>
+<style>
+@font-face{font-family:Display;src:url(../assets/barlowcondensed700.woff2)}
+@font-face{font-family:Inter;src:url(../assets/inter400.woff2);font-weight:100 900}
+*{box-sizing:border-box}body{background:#f2f3f4;color:#171a1c;margin:0;font:15px/1.5 Inter,Arial,sans-serif}
+main{max-width:1680px;padding:38px 4.5vw;margin:auto}
+h1,h2{font:clamp(40px,4vw,65px)/1 Display,sans-serif;text-transform:uppercase;margin:0}h2{font-size:33px;margin:44px 0 20px}
+strong{color:#cc1d26}section,header,nav,.links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:26px}
+a,button{font:inherit;font-weight:650;color:inherit;text-decoration:none;cursor:pointer}
+nav{gap:4px;background:#fff;padding:5px;border:1px solid #dce0e4;border-radius:7px}
+button{padding:10px 16px;background:none;border:0;border-radius:4px}button[aria-pressed=true]{background:#15191c;color:white}
+header a{background:#d61c25;color:white;padding:14px 21px;border-radius:5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.grid.mobile{max-width:820px;margin:auto}figure{margin:22px 0 0}
+figcaption{font-weight:650;font-size:14px;margin-bottom:11px}
+img{display:block;width:100%;border-radius:5px;box-shadow:0 6px 22px #15191c14}
+#original{aspect-ratio:1440/960;object-fit:cover;object-position:top}
+.mobile #original{aspect-ratio:390/844}
+.links a{display:block;padding:14px;background:white;border-radius:4px}
+.links a:hover{color:#ce1720}p{color:#50585d}
+@media(max-width:650px){.grid{grid-template-columns:1fr;gap:4px}main{padding-block:23px}button{padding:8px 13px}}
+</style>
+<main><header><h1>SkateStopper<strong>.ca</strong> / Review</h1><a id="open" href="http://127.0.0.1:8790/">Open local preview ↗</a></header>
+<section><nav aria-label="Language"><button data-lang="en" aria-pressed="true">English</button><button data-lang="fr" aria-pressed="false">Français</button></nav>
+<nav aria-label="Viewport"><button data-size="desktop" aria-pressed="true">Desktop</button><button data-size="mobile" aria-pressed="false">Phone</button></nav></section>
+<div class="grid"><figure><figcaption>Original · Archived December 16</figcaption><a href="../../recovery/reference/images/home-en-desktop.webp"><img id="original" src="../../recovery/reference/images/home-en-desktop.webp" alt="Original English homepage"></a></figure>
+<figure><figcaption><strong>Rebuild</strong> · Private preview</figcaption><a href="desktop-en.jpg"><img id="after" src="desktop-en.jpg" alt="Rebuilt English homepage"></a></figure></div>
+<h2>Explore the rebuild</h2>
+<div class="links"><a href="homepage.jpg">Full homepage</a><a href="selection.jpg">Surface selector</a><a href="catalogue.jpg">Products</a><a href="city.jpg">Montréal</a><a href="product-mobile.jpg">French product</a><a href="guide.jpg">Article</a><a href="quote.jpg">Quote request</a></div>
+<p>The comparison and page images open directly from this folder. The interactive site uses the private local server. Quote delivery is disabled in preview.</p>
+</main>
+<script>
+const q=s=>document.querySelector(s)
+for(const button of document.querySelectorAll('button'))button.addEventListener('click',()=>{
+ for(const item of button.parentElement.children)item.setAttribute('aria-pressed',String(item===button))
+ const lang=q('[data-lang][aria-pressed=true]').dataset.lang
+ const size=q('[data-size][aria-pressed=true]').dataset.size
+ const phone=size==='mobile'
+ q('.grid').classList.toggle('mobile',phone)
+ q('#open').href='http://127.0.0.1:8790/'+(lang==='fr'?'fr':'')
+ for(const [sel,src] of [['#original','../../recovery/reference/images/home-'+lang+'-'+size+'.webp'],['#after',(phone?'phone':'desktop')+'-'+lang+'.jpg']]){
+  const image=q(sel)
+  image.src=src
+  image.parentElement.href=src
+  image.alt=(sel==='#original'?'Original':'Rebuilt')+(lang==='en'?' English':' French')+' homepage'
+ }
+})
+</script></html>
