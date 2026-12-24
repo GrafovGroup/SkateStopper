@@ -2,6 +2,7 @@
 from html import escape as esc
 from migration import PAIRS, ITEMS, CITIES, REGIONS, CONTACT, _french
 from migration_notes import TOPICS
+from image_text import ALT
 
 SURFACES = [k for k in ITEMS if 'priceRange' in ITEMS[k]]
 SECTORS = [k for k in ITEMS if k not in SURFACES]
@@ -80,7 +81,7 @@ def footer(fr):
     <div class="fine"><span>© SkateStopper.ca</span><span>{['Images illustrate possible applications. Confirm details before ordering.','Images à titre indicatif. Confirmez les détails avant de commander.'][fr]}</span>
     {jump('/privacy',fr)}{jump('/terms',fr)}</div></div></footer>'''
 
-def picture(src, alt='', eager=False, cls=''):
+def picture(src, alt, eager=False, cls=''):
     srcset=''
     if src.startswith('/assets/') and src.endswith('.webp'):
         srcset=f' srcset="{src[:-5]}-sm.webp 840w, {src} 1920w" sizes="(max-width: 740px) 100vw, {("100vw" if "scene" in cls else "65vw")}"'
@@ -94,9 +95,9 @@ def visual(k, fr):
         i=SURFACES.index(k)-1
         return '/assets/'+SCENES[i]+'.webp', SCENE_ALT[i][fr]
     if k in CITIES:
-        return f'/images/cities/{k}-hero.webp',label('/'+k, fr)
+        return f'/images/cities/{k}-hero.webp', ALT[k][fr]
     typ = 'products' if k in SURFACES else 'industries'
-    return f'/images/{typ}/{k}.webp', (['Example','Exemple'][fr]+' · '+label('/'+k,fr))
+    return f'/images/{typ}/{k}.webp', ALT[k][fr]
 
 def eyebrow(en,frtext,fr):
     return '<span class="kicker">'+esc(frtext if fr else en)+'</span>'

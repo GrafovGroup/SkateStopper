@@ -58,7 +58,7 @@ def cards(keys,fr,kind=''):
     result=''
     for k in keys:
         name=label('/'+k,fr)
-        pic=picture(visual(k,fr)[0])
+        pic=picture(*visual(k,fr))
         result+=jump('/'+k,fr,f'<div>{pic}</div><span>{esc(name)}{ARROW}</span>', 'card')
     return f'<div class="cards {kind}">{result}</div>'
 
@@ -79,7 +79,7 @@ def resources(fr,articles=True):
     title=(['Field notes','Carnet de terrain'] if articles else ['Product guides','Guides des produits'])[fr]
     if articles:
         pics=[SURFACES[2],SECTORS[-1],SURFACES[1],SURFACES[3]]
-        body='<div class="cards four">'+''.join(jump(p,fr,'<div>'+picture(visual(pics[i],fr)[0])+'</div><span>'+esc(editorial.heading(p,fr))+ARROW+'</span>','card') for i,p in enumerate(paths))+'</div>'
+        body='<div class="cards four">'+''.join(jump(p,fr,'<div>'+picture(*visual(pics[i],fr))+'</div><span>'+esc(editorial.heading(p,fr))+ARROW+'</span>','card') for i,p in enumerate(paths))+'</div>'
     else:
         body='<div class="lines">'+''.join(jump(p,fr,esc(editorial.heading(p,fr))+ARROW) for p in paths)+'</div>'
     return block(row(title)+body,'' if articles else 'muted')
@@ -125,7 +125,7 @@ def local(city,fr,k=None):
     guide=linkpath('/'+k,fr,label('/'+k,fr)) if k else linkpath('/'+prov,fr,label('/'+prov,fr))
     body=block(f'''<div class="regional"><div>{eyebrow("Site planning","Planification",fr)}
     <h2>{esc(title)}</h2><p>{esc(intro)}</p><p>{esc(context)}</p>{guide}</div>
-    <figure>{picture(visual(city,fr)[0] if k else '/assets/ledge.webp')}
+    <figure>{picture(*visual(city if k else SURFACES[1],fr))}
     <figcaption>{esc(name) if k else ref} · {['Illustrative image','Image à titre indicatif'][fr]}</figcaption></figure></div>''')
     if k:
         faq=''.join('<details><summary>'+esc(q)+'</summary><p>'+esc(a)+'</p></details>' for q,a in migration.topic_faq(city,k,fr))

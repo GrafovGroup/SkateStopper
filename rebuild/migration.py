@@ -338,6 +338,13 @@ def discovery(outdir):
     archived = BASE / 'site'
     robots = (archived/'robots.txt').read_text(encoding='utf-8').replace('Disallow: /_next\n', '')
     sitemap = re.sub(r'<lastmod>[^<]+</lastmod>\s*', '', (archived/'sitemap.xml').read_text(encoding='utf-8'))
+    # Include every primary, indexable route while preserving the archived order.
+    listed = set(re.findall(r'<loc>([^<]+)</loc>', sitemap))
+    with (BASE/'docs/pages.csv').open(encoding='utf-8') as handle:
+        extra = [_url(row['path']) for row in csv.DictReader(handle)
+                 if row['page_kind'] == 'content' and row['noindex'] == 'False'
+                 and PRIMARY[row['path']] == row['path'] and _url(row['path']) not in listed]
+    sitemap = sitemap.replace('</urlset>', ''.join(f'<url>\n<loc>{loc}</loc>\n</url>\n' for loc in extra) + '</urlset>')
     (out/'robots.txt').write_text(robots, encoding='utf-8')
     (out/'sitemap.xml').write_text(sitemap, encoding='utf-8')
     def listing(fr, product):

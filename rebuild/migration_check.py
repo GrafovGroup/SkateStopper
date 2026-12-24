@@ -79,7 +79,9 @@ def audit(output):
             first.setdefault(problem, path)
 
     sitemap = locs(out/'sitemap.xml')
-    require(sorted(sitemap) == sorted(locs(ROOT/'site'/'sitemap.xml')), 'Sitemap URL changes', 'sitemap.xml')
+    require(set(locs(ROOT/'site'/'sitemap.xml')) <= set(sitemap), 'Missing archived URL', 'sitemap.xml')
+    expected = {DOMAIN + (p if p != '/' else '') for p in canonical_set if pages[p]['noindex'] == 'False'}
+    require(set(sitemap) == expected and len(sitemap) == len(expected), 'Incomplete or duplicate sitemap', 'sitemap.xml')
     require(all(route(u) in canonical_set and pages[route(u)]['noindex'] == 'False' for u in sitemap),
             'Non-primary or noindex paths listed', 'sitemap.xml')
     metrics['sitemap entries'] = len(sitemap)
@@ -172,7 +174,7 @@ def audit(output):
         switches = [node for node in doc.find_all('a', href=True) if node.has_attr('data-lang')]
         require(len(switches) == 1 and route(switches[0]['href']) == translated, 'Missing link to translated page', path)
         for img in doc.find_all('img'):
-            require(img.has_attr('alt'), 'Image without alt attribute', path)
+            require(img.get('alt', '').strip(), 'Image without alternative text', path)
             require(img.get('src'), 'Image without src', path)
             for target in [img.get('src','')] + [part.strip().split()[0] for part in img.get('srcset','').split(',') if part.strip()]:
                 if target.startswith('data:'):

@@ -25,6 +25,7 @@ Use `--only / /fr /products` for a quick iteration or `--jobs 1` for sequential 
 | Work | Source |
 | --- | --- |
 | Shared navigation, brand, illustrations, selector and quote form | [components.py](components.py) |
+| English and French photo descriptions | [image_text.py](image_text.py) |
 | Page templates, headings, routing and social cards | [build.py](build.py) |
 | Six product and seven industry pages in both languages | [solutions.py](solutions.py) |
 | About, legal pages, FAQ, nine product guides and four articles | [editorial.py](editorial.py) |
@@ -58,7 +59,7 @@ Package only a tested, clean directory. The packaging step validates names and c
 
 ### Release candidate checks
 
-- Preserved all 2,720 archived successful page paths, all 190 sitemap entries, 2,496 noindex policies and all 12 service preselection URLs. Redirected 11 historical aliases and the previously broken French concrete route. Kept all page aliases accessible. Consolidated 26 conflicting national canonical tags to the appropriate same-language primary URLs. The result has 1,442 primary paths, including the noindex city topics.
+- Preserved all 2,720 archived successful page paths, all 190 archived sitemap entries plus four missing English and French territory URLs, 2,496 noindex policies and all 12 service preselection URLs. Redirected 11 historical aliases and the previously broken French concrete route. Kept all page aliases accessible. Consolidated 26 conflicting national canonical tags to the appropriate same-language primary URLs. The result has 1,442 primary paths, including the noindex city topics.
 - Checked 174,066 internal links and all 2,722 fragment references. Confirmed all primary pages are reachable through links. Validated breadcrumbs, alternative languages, social images and 7,708 visible FAQ pairs against structured data. The redesigned copy revises unverified numerical, commercial and compliance promises. Search positions require real post-launch monitoring.
 - Chrome rendered every content URL and both error pages at 1440 and 390 pixels, plus 107 representative routes at 320 and 768 pixels. All 5,658 checks passed with zero unexpected external requests. The journey suite also exercised bilingual navigation, city filtering, quote field validation, language changes, edits, failed delivery, retry and receipt with simulated delivery.
 - The extracted release passed 5,693 preview server checks and 5,719 Apache checks. These tests do not prove certificate validity or mail delivery on WHC.
