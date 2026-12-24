@@ -1,2 +1,0 @@
-# Install as /fr/.htaccess. The parent handles all rewrites.
-ErrorDocument 404 /fr/404.html

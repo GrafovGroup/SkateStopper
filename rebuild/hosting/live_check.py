@@ -12,6 +12,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--resolve', help='WHC IPv4 address for a pre-propagation check')
     parser.add_argument('--http-only', action='store_true', help='Before certificate issuance')
+    parser.add_argument('--http1', action='store_true', help='Repeat with HTTP/1.1 to catch protocol-specific redirects')
     args = parser.parse_args()
     dist = Path(__file__).resolve().parents[1] / 'dist'
     cases = [
@@ -27,6 +28,8 @@ def main():
             (ORIGIN + '/fr/', 308, '/fr'),
             (ORIGIN + '/fr/missing-page', 404, 'fr/404.html'),
             (ORIGIN + '/missing-page', 404, '404.html'),
+            (ORIGIN + '/fr/toronto/missing-page', 404, 'fr/404.html'),
+            (ORIGIN + '/fr', 200, 'fr.html'),
         ])
         for route in ('/', '/fr', '/contact', '/fr/nous-joindre', '/toronto', '/fr/toronto/bloque-skate',
                       '/assets/site.js', '/assets/style.css', '/assets/bench.webp', '/robots.txt', '/sitemap.xml'):
@@ -37,6 +40,8 @@ def main():
         head, body = Path(temp) / 'headers', Path(temp) / 'body'
         for url, expected, target in cases:
             cmd = ['curl', '-sS', '--max-time', '15', '-o', str(body), '-D', str(head), '-w', '%{http_code}']
+            if args.http1:
+                cmd.append('--http1.1')
             if args.resolve:
                 for host in ('skatestopper.ca', 'www.skatestopper.ca'):
                     for port in ('80', '443'):

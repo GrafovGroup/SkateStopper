@@ -13,7 +13,7 @@ def inventory(root):
         if obj.is_symlink(): raise ValueError(obj)
         if not obj.is_file():continue
         key=obj.relative_to(root).as_posix()
-        if key not in ('.htaccess','fr/.htaccess'):
+        if key != '.htaccess':
             if any(part.startswith('.') for part in key.split('/')) or obj.suffix not in (
                 '.html','.webp','.png','.ico','.svg','.css','.js','.woff2','.xml','.txt','.webmanifest'):
                 raise ValueError('Unexpected upload file '+key)
@@ -29,7 +29,7 @@ def main():
     target=args.output_zip.resolve()
     if target.exists() or src in target.parents:raise FileExistsError(target)
     inventory1=inventory(src)
-    required={'index.html','fr.html','404.html','fr/404.html','.htaccess','fr/.htaccess','assets/site.js',
+    required={'index.html','fr.html','404.html','fr/404.html','.htaccess','assets/site.js',
               'assets/style.css','sitemap.xml','robots.txt','llms.txt'}
     if not required<=inventory1.keys() or sum(name.endswith('.html') for name in inventory1)!=2722:
         raise ValueError('Incomplete build')
@@ -44,7 +44,7 @@ def main():
             check.extractall(restored)
         if inventory(restored)!=inventory1:raise ValueError('ZIP content mismatch')
         shutil.copyfile(tmp,target)
-    print('Verified',len(inventory1),'web files including both .htaccess files')
+    print('Verified',len(inventory1),'web files including root .htaccess')
     print('Bytes',target.stat().st_size)
     print('SHA256',hashlib.sha256(target.read_bytes()).hexdigest())
 if __name__=='__main__':main()

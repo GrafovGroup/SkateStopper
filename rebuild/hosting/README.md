@@ -23,12 +23,7 @@ The Apache test copies the public tree into a temporary location, discards PHP, 
 
 ## Production preparation
 
-Keep DNS, the original hosting and mail unchanged until private review and launch approval. Use a dedicated document root with the generated files only. Check that a transfer preserves hidden files, in particular these two.
-
-| Source | Location inside document root |
-| --- | --- |
-| `.htaccess` | `.htaccess` |
-| `fr.htaccess` | `fr/.htaccess` |
+Keep DNS, the original hosting and mail unchanged until private review and launch approval. Use a dedicated document root with the generated files only. Preserve the hidden root `.htaccess` file. Retire any previous `fr/.htaccess` when upgrading. On WHC LiteSpeed, a nested configuration can redirect `/fr` to `/fr/` before the root rules run, creating a redirect loop. The root rules now serve the French error document using the original request path.
 
 The root requires Apache 2.4 or compatible handling of rewrite, file type, directory, error document and options directives. Header handling provides the production content security policy. The configuration assumes HTTPS reaches the web server with `HTTPS=on`. If WHC terminates TLS elsewhere, verify the server configuration with WHC before use. Keep private configuration, archives, deployment scripts and inquiry storage outside the web root.
 

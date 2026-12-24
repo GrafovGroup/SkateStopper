@@ -46,9 +46,12 @@ def prepare(out):
     app=json.loads((ROOT/'site/manifest.webmanifest').read_text())
     app.update(name="SkateStopper.ca",short_name="SkateStopper.ca",description="Skate stoppers for public spaces · Bloque-skate pour espaces publics")
     (out/'manifest.webmanifest').write_text(json.dumps(app,ensure_ascii=False))
-    for path,src in [('.htaccess','hosting/.htaccess'),('fr/.htaccess','hosting/fr.htaccess')]:
-        (out/path).parent.mkdir(exist_ok=True,parents=True)
-        shutil.copy2(HERE/src,out/path)
+    (out/'fr').mkdir(exist_ok=True)
+    # Remove only the obsolete generated rule from earlier local builds.
+    obsolete=out/'fr/.htaccess'
+    if obsolete.is_file() and obsolete.read_text().startswith('# Install as /fr/.htaccess. The parent handles all rewrites.'):
+        obsolete.unlink()
+    shutil.copy2(HERE/'hosting/.htaccess',out/'.htaccess')
     migration.discovery(out)
 
 def cards(keys,fr,kind=''):

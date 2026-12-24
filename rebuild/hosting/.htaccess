@@ -21,7 +21,11 @@ RewriteEngine On
 RewriteRule ^\.well-known/(?:acme-challenge|pki-validation)/[A-Za-z0-9_.-]+$ - [L]
 RewriteRule (^|/)\. - [R=404,L]
 
-# ErrorDocument makes an internal request for the localized page.
+# A nested fr/.htaccess makes LiteSpeed redirect /fr to /fr/ before root rules.
+# Use the original browser request to localize the internal error document.
+RewriteCond %{ENV:REDIRECT_STATUS} ^404$
+RewriteCond %{THE_REQUEST} "\s/+fr(?:[/?\s])" [NC]
+RewriteRule ^404\.html$ fr/404.html [END]
 RewriteCond %{ENV:REDIRECT_STATUS} ^404$
 RewriteRule ^(?:fr/)?404\.html$ - [END]
 RewriteRule ^(?:fr/)?404(?:\.html)?/?$ - [R=404,L]

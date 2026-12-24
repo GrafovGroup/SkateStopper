@@ -54,7 +54,7 @@ node rebuild/tests/previews.cjs
 python3 -B rebuild/package.py rebuild/out/SkateStopper-WHC-next.zip
 ```
 
-Package only a tested, clean directory. The packaging step validates names and compares extracted file digests. Use a new package filename each time. The output includes both hidden .htaccess files. Keep a copy of the previous files, DNS values and mail configuration before any deployment. Obtain launch approval before extracting to the web root or changing DNS.
+Package only a tested, clean directory. The packaging step validates names and compares extracted file digests. Use a new package filename each time. The release has one root .htaccess file. Retire the previous fr/.htaccess when updating an existing deployment. Keep a copy of the previous files, DNS values and mail configuration before any deployment. Obtain launch approval before extracting to the web root or changing DNS.
 
 ### Release candidate checks
 
