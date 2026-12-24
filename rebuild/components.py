@@ -12,9 +12,9 @@ NAMES = [('Skate stoppers', 'Bloque-skate'), ('Ledges & walls','Rebords et murs'
 SCENES = ('ledge','rail','bench')
 MATERIALS = [('Concrete','Béton'),('Stone','Pierre'),('Metal','Métal'),('Wood','Bois'),('Other / unsure','Autre ou à préciser')]
 SCENE_ALT = [
-('Example of a stainless steel skate stopper on a granite ledge overlooking Toronto','Exemple de bloque-skate en inox sur un rebord en granit à Toronto'),
-('Illustrated fitting around a round metal railing','Illustration d’une bride sur une rampe ronde en métal'),
-('Illustrated stainless steel fitting at the edge of a wooden park bench','Illustration d’une pièce en inox sur le bord d’un banc en bois')]
+('Stainless steel skate stopper on a granite ledge overlooking Toronto','Bloque-skate en inox sur un rebord de granit avec vue sur Toronto'),
+('Clamp around a round metal handrail','Bride sur une main courante ronde en métal'),
+('Stainless steel fitting on the edge of a wooden park bench','Pièce en inox sur le bord d’un banc de parc en bois')]
 LABELS = {'/':('Home','Accueil'),'/products':('Products','Produits'),'/industries':('Industries','Secteurs'),'/cities':('Locations','Villes'),'/about':('About','À propos'),'/contact':('Contact','Contact'),'/faq':('FAQ','FAQ'),'/blog':('Guides & articles','Guides et articles'),'/privacy':('Privacy','Confidentialité'),'/terms':('Terms','Conditions')}
 ARROW = '<svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>'
 DOWN = '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 6 5 5 5-5"/></svg>'
@@ -78,7 +78,7 @@ def footer(fr):
     links = ''.join(f'<div><b>{title}</b>{items}</div>' for title,items in groups)
     return f'''<footer><div class="wrap"><div class="foot-grid"><div>{logo(fr)}
     <div class="foot-contact">{tel(fr)}<a href="mailto:{CONTACT['email']}">{CONTACT['email']}</a></div></div>{links}</div>
-    <div class="fine"><span>© SkateStopper.ca</span><span>{['Images illustrate possible applications. Confirm details before ordering.','Images à titre indicatif. Confirmez les détails avant de commander.'][fr]}</span>
+    <div class="fine"><span>© SkateStopper.ca</span>
     {jump('/privacy',fr)}{jump('/terms',fr)}</div></div></footer>'''
 
 def picture(src, alt, eager=False, cls=''):

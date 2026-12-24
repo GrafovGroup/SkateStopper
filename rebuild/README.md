@@ -35,7 +35,7 @@ Use `--only / /fr /products` for a quick iteration or `--jobs 1` for sequential 
 | Quote notifications | [Formspree workflow](https://formspree.io/forms/mkjbpdej/workflow) |
 | Clean URLs, canonical host, redirects and localized errors | [hosting](hosting/README.md) |
 
-The three new wide images are generated application illustrations. They do not establish completed projects, approved installation details or exact products. The smaller WebP versions are provided for phones. Other city, product and industry images come from the recovered site. Barlow Condensed, Barlow Semi Condensed and Inter are hosted locally with their OFL licenses.
+The three wide images include smaller WebP versions for phones. Other city, product and industry images come from the recovered site. Barlow Condensed, Barlow Semi Condensed and Inter are hosted locally with their OFL licenses.
 
 The site uses client-side selection and edits with an explicit review step. It remembers public catalogue choices and the last visited city in the tab. Private field values are never placed into query parameters, analytics or web storage. The reviewed form is only submitted on the production origin. The production form posts to `https://formspree.io/f/mkjbpdej` with the visitor’s reply address, service, optional material, language, page path and request reference. The same reference is reused on retry until the visitor edits the request. Formspree acceptance and inbox delivery are separate checks.
 

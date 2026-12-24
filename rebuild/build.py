@@ -121,12 +121,10 @@ def local(city,fr,k=None):
     context=CONTEXT[setting][fr] if k else migration.city_example(city,fr)
     title=['Planning your project in '+name,'Préparer votre projet à '+name][fr]
     intro=TOPICS[k][fr] if k else ['Start with a photo of each worn section and a measurement of the exposed edge. Keep the locations separate so that materials and quantities can be compared.', 'Prenez une photo de chaque section usée et mesurez le rebord exposé. Distinguez les emplacements pour comparer les matériaux et les quantités.'][fr]
-    ref=['Application illustration','Illustration d’une application'][fr]
     guide=linkpath('/'+k,fr,label('/'+k,fr)) if k else linkpath('/'+prov,fr,label('/'+prov,fr))
     body=block(f'''<div class="regional"><div>{eyebrow("Site planning","Planification",fr)}
     <h2>{esc(title)}</h2><p>{esc(intro)}</p><p>{esc(context)}</p>{guide}</div>
-    <figure>{picture(*visual(city if k else SURFACES[1],fr))}
-    <figcaption>{esc(name) if k else ref} · {['Illustrative image','Image à titre indicatif'][fr]}</figcaption></figure></div>''')
+    <figure>{picture(*visual(city if k else SURFACES[1],fr))}</figure></div>''')
     if k:
         faq=''.join('<details><summary>'+esc(q)+'</summary><p>'+esc(a)+'</p></details>' for q,a in migration.topic_faq(city,k,fr))
         body+=block('<div class="prose">'+row(['Common questions','Questions fréquentes'][fr])+faq+'</div>','muted')

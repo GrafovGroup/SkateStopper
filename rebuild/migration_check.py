@@ -78,6 +78,20 @@ def audit(output):
             issues[problem] += 1
             first.setdefault(problem, path)
 
+    # Check every rendered page, including localized errors and accessible text.
+    image_notice = re.compile(
+        r"\billustrat(?:e[ds]?|ion[s]?|ive)\b|à titre indicatif|"
+        r"(?:photos?|images?|renders?) (?:are )?for (?:reference|display) only|"
+        r"(?:confirm|confirmez) (?:les )?d[ée]tails (?:before|avant)|"
+        r"(?:ai[- ]generated (?:image|photo)|(?:image|photo) générée par (?:l[’'])?ia)",
+        re.I,
+    )
+    for page in out.rglob('*.html'):
+        content = page.read_text(encoding='utf-8')
+        require(not image_notice.search(content), 'Public image disclaimer', str(page.relative_to(out)))
+        require('<div class="fine"><span>© SkateStopper.ca</span><span>' not in content,
+                'Extra footer notice', str(page.relative_to(out)))
+
     sitemap = locs(out/'sitemap.xml')
     require(set(locs(ROOT/'site'/'sitemap.xml')) <= set(sitemap), 'Missing archived URL', 'sitemap.xml')
     expected = {DOMAIN + (p if p != '/' else '') for p in canonical_set if pages[p]['noindex'] == 'False'}

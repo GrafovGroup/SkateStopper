@@ -150,7 +150,7 @@ footer .foot-contact .tel{display:flex}
 .foot-contact{margin-top:25px}
 .foot-grid b{display:block;margin-bottom:20px}
 .fine{border-top:1px solid #ffffff30;padding:22px 0;display:flex;gap:25px;align-items:center;color:#b8bfc1;font-size:13px}
-.fine span:nth-child(2){margin-right:auto}
+.fine span:first-child{margin-right:auto}
 .subhero{position:relative}
 .subhero .wrap{display:grid;grid-template-columns:1.07fr 1fr;gap:6%;align-items:center}
 .subhero .wrap>div{padding-block:clamp(50px,5vw,96px)}
@@ -187,7 +187,6 @@ footer .foot-contact .tel{display:flex}
 .end .bar{margin:0}
 .ink+.ink{border-top:1px solid #ffffff44}
 .regional img{aspect-ratio:1.48}
-.regional figcaption{font-size:13px;margin-top:8px;color:#5b6366}
 .province{border-top:1px solid var(--line);padding:45px 0 28px}
 .search{display:flex;align-items:end;gap:30px;margin-bottom:42px}
 .search label{width:min(100%,580px)}
@@ -232,7 +231,6 @@ footer .foot-contact .tel{display:flex}
  .foot-grid>div:first-child{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}
  .foot-contact{margin-top:0}
  .fine{flex-wrap:wrap;gap:18px}
- .fine span:nth-child(2){order:3;flex-basis:100%}
  .end .btn{flex:none}
 }
 @media(max-width:740px){
